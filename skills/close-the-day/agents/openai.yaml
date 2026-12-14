@@ -1,0 +1,6 @@
+interface:
+  display_name: "Close the day"
+  short_description: "Take what mattered today into your OS"
+  default_prompt: "Close the day."
+policy:
+  allow_implicit_invocation: true

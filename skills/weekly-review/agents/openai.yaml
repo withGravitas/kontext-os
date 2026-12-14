@@ -1,0 +1,6 @@
+interface:
+  display_name: "Weekly review"
+  short_description: "Decide open loops and keep your OS clean"
+  default_prompt: "Run my weekly review."
+policy:
+  allow_implicit_invocation: true

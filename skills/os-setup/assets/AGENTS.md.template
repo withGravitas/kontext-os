@@ -1,0 +1,44 @@
+# {{OS_NAME}}
+
+This folder is the context OS of {{OWNER_NAME}}: who they are, what they work on, the people around them, what was decided and what is still open. It is plain Markdown so every AI assistant can read it, and it is the single source of truth. What an assistant keeps in its own memory is a cache; when the two disagree, this folder wins.
+
+Set up {{DATE}} with shared-context-plugin. Storage: {{STORAGE}}. Content language: {{LANGUAGE}}.
+
+## Read first
+
+1. This file.
+2. `00_system/conventions.md` before you create, move or file anything. It says where everything goes.
+3. `10_context/me.md` before you write anything for or about {{OWNER_NAME}}. It says how they want to work with assistants.
+
+Then read the specific files the task needs. Do not answer from memory of an earlier conversation when the answer is in this folder.
+
+## Map
+
+| Folder | What lives here |
+|---|---|
+| `00_system` | How the OS works: conventions, the log, open contradictions (tensions). |
+| `10_context` | Who and what: the owner, their company, the people around them (`10_context/people/`). |
+| `20_projects` | Work with a goal and an end. One folder per project, with a note of the same name. |
+| `50_notes` | What happened or was learned: meeting notes, decisions, research. |
+| `60_daily` | Current state, not a diary. The newest daily note holds every open loop with its age. Weekly reviews live here too. |
+| `90_archive` | Finished projects and stale notes. Moved here, never deleted. |
+
+Do not create new top-level folders. The weekly review proposes one when the material for it exists.
+
+## Rules for every assistant
+
+1. **Add, never overwrite.** Write what is worth keeping into the file `conventions.md` names and tell the owner what went where. Existing text stays; a contradiction goes to `00_system/tensions.md` for the owner to decide. New open loops are candidates until the owner confirms them.
+2. **Only what was said.** Write what the owner told you or what a source shows. Your own guesses, advice and research results are not facts about the owner.
+3. **Log every write.** A session that changes files appends one line to `00_system/log.md` before it ends, in the format given in `conventions.md`.
+4. **Offer to capture.** When a conversation produced a decision, a new fact about a person or project, or a file worth keeping, offer in one line at the end to save it ("Should I save X to the OS?"). One yes is enough. Do not offer after small talk or quick questions.
+5. **Keep this map honest.** If the real folders differ from the map above, say so.
+
+## Rituals
+
+| When | Say | What happens |
+|---|---|---|
+| Any time | "Remember this" | capture: saves something to the right file right away |
+| Evening | "Close the day" | close-the-day: takes what mattered from today's conversations into the OS and updates the open loops |
+| Weekly | "Weekly review" | weekly-review: forces a decision on every loop older than seven days and checks the structure |
+
+Built with [shared-context-plugin](https://github.com/withGravitas/shared-context-plugin) by Gravitas (withgravitas.de).

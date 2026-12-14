@@ -1,0 +1,17 @@
+# Tensions
+
+Open contradictions between new input and what the OS already says. Assistants record them here and never resolve them by overwriting. The owner decides what is true; then the curated file is updated and the entry moves to Resolved with the decision.
+
+Format per entry:
+
+```
+## YYYY-MM-DD short title
+- Existing: <statement> (file: <path>)
+- New input: <conflicting statement> (source: <where it came from>)
+- Conflict: <one line>
+- Status: open
+```
+
+## Open
+
+## Resolved

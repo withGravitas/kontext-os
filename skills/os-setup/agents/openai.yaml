@@ -1,0 +1,6 @@
+interface:
+  display_name: "Set up your OS"
+  short_description: "Create a shared context OS for all your AI assistants"
+  default_prompt: "Set up my OS."
+policy:
+  allow_implicit_invocation: true

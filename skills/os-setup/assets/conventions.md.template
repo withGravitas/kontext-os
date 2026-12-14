@@ -1,0 +1,74 @@
+# Conventions
+
+The rules that keep {{OS_NAME}} in order. Every skill and every assistant reads this file before it files anything. Change a rule here once and every assistant follows it.
+
+## Where things go
+
+Ask the questions in this order and take the first match.
+
+| Question | Destination |
+|---|---|
+| Is it about the owner: role, background, preferences, how they want to work with assistants? | `10_context/me.md` |
+| Is it about their company or organisation: what it does, offers, strategy, facts? | `10_context/<company-slug>.md` |
+| Is it about a person? | `10_context/people/<firstname-lastname>.md` |
+| Does it belong to a piece of work with a goal and an end? | `20_projects/<project-slug>/` |
+| Did it happen or was it learned: a meeting, a decision, research? | `50_notes/` |
+| Is it unfinished, undated and would otherwise be forgotten? | the Open loops table in today's `60_daily/YYYY-MM-DD.md` |
+| Is it finished or dead? | `90_archive/`, keeping its name |
+| Does it contradict something already in the OS? | `00_system/tensions.md`, see below |
+
+Prefer adding to an existing file over creating a new one. Fewer, fuller notes beat many fragments.
+
+## Naming
+
+- Folders and files: `lowercase-kebab`, for example `website-relaunch`.
+- A project folder has a note of the same name: `20_projects/website-relaunch/website-relaunch.md`.
+- Meeting notes and decisions: `YYYY-MM-DD-short-title.md` in `50_notes/`, or in the project folder when they belong to one project.
+- People: `firstname-lastname.md` in `10_context/people/`.
+- Daily notes: `YYYY-MM-DD.md`, weekly reviews: `YYYY-Www.md` (ISO week), both in `60_daily/`.
+- Link related notes with `[[file-name]]`. Links go by file name, so moving a file does not break them.
+
+## What counts as worth keeping
+
+Keep what will still be true and useful in a month, in a conversation about something else: people and how the owner relates to them, decisions and the reason for them, project goals and status, preferences, constraints, commitments. Leave out what expires with the task at hand, small talk, and anything you inferred but the owner did not say.
+
+Never store passwords, account or card numbers, or ID numbers. Ask before storing health details or other private matters about the owner or other people.
+
+## The daily note
+
+The newest daily note is the current state of everything open. Shape:
+
+```markdown
+# YYYY-MM-DD
+
+## Open loops
+
+| Open since | Item | What closes it | Owner |
+|---|---|---|---|
+
+## What happened
+
+What actually happened today and what came out of it.
+
+## Closed today
+
+Items that left the Open loops table, with one line on how they closed.
+```
+
+Three rules:
+
+1. **Age never resets.** When a new daily note is created, every unresolved row is copied from the previous one with its original open-since date. The age is the pressure.
+2. **Every row names what closes it.** "Offer sent to Miller" closes. "Follow up with Miller" does not. If nobody can say what closes it, or the next move belongs to someone else, it does not go in the table.
+3. **Only the weekly review removes rows that are not done.** Other skills may add rows and move finished rows to Closed today. No skill deletes a line the owner wrote by hand. A row is never in Closed today and in the table at the same time.
+
+## Tensions
+
+When new input contradicts the OS, add an entry to `00_system/tensions.md` in the format given there and leave the existing text untouched. The owner decides which is true; then the curated file is updated and the entry moves to Resolved.
+
+## Log
+
+Every session that changes files appends one line to `00_system/log.md`, newest at the bottom:
+
+`YYYY-MM-DD HH:MM | who or which skill | read: <files> | wrote: <files> | flagged: <tensions or none>`
+
+The log records what ran and what it touched. Findings and open items belong in the daily note, not in the log.

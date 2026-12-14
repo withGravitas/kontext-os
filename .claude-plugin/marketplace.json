@@ -1,0 +1,18 @@
+{
+  "name": "withgravitas",
+  "owner": {
+    "name": "Gravitas GmbH",
+    "email": "mario.ottmann@withgravitas.de"
+  },
+  "metadata": {
+    "description": "Open plugins by Gravitas.",
+    "version": "0.1.2"
+  },
+  "plugins": [
+    {
+      "name": "shared-context-plugin",
+      "source": "./",
+      "description": "One Markdown context OS that all your AI assistants share: setup, capture, close-the-day, weekly-review."
+    }
+  ]
+}

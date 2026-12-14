@@ -1,0 +1,5 @@
+# Log
+
+One line per session that changed files, newest at the bottom. Format in `conventions.md`.
+
+{{DATE}} | os-setup | read: none | wrote: AGENTS.md, CLAUDE.md, 00_system, 10_context, 20_projects, 60_daily | flagged: none

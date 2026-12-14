@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shared-context-plugin",
+  "version": "0.1.2",
+  "description": "One context OS of plain Markdown files that Claude, ChatGPT and other AI assistants all read and maintain. Four skills: os-setup, capture, close-the-day, weekly-review.",
+  "author": { "name": "Gravitas GmbH", "email": "mario.ottmann@withgravitas.de", "url": "https://withgravitas.de" },
+  "homepage": "https://github.com/withGravitas/shared-context-plugin",
+  "repository": "https://github.com/withGravitas/shared-context-plugin",
+  "license": "MIT",
+  "keywords": ["second-brain", "context", "memory", "markdown", "agents-md", "rituals"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Shared context",
+        "shortDescription": "One Markdown OS that all your AI assistants share",
+        "developerName": "Gravitas",
+        "category": "Productivity",
+        "websiteURL": "https://withgravitas.de",
+        "defaultPrompt": ["Set up my OS.", "Close the day.", "Run my weekly review."]
+      }
+    }
+  }
+}
