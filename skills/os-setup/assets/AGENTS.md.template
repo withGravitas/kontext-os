@@ -19,9 +19,9 @@ Then read the specific files the task needs. Do not answer from memory of an ear
 | `00_system` | How the OS works: conventions, the log, open contradictions (tensions). |
 | `10_context` | Who and what: the owner, their company, the people around them (`10_context/people/`). |
 | `20_projects` | Work with a goal and an end. One folder per project, with a note of the same name. |
-| `50_notes` | What happened or was learned: meeting notes, decisions, research. |
+| `50_notes` | What happened or was learned: meeting notes, decisions, research. Created with the first such note. |
 | `60_daily` | Current state, not a diary. The newest daily note holds every open loop with its age. Weekly reviews live here too. |
-| `90_archive` | Finished projects and stale notes. Moved here, never deleted. |
+| `90_archive` | Finished projects and stale notes. Moved here, never deleted. Created with the first archived item. |
 
 Do not create new top-level folders. The weekly review proposes one when the material for it exists.
 

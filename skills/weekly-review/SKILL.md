@@ -40,15 +40,25 @@ List every open entry in `00_system/tensions.md`. For each one the user wants to
 
 ## 4. Structure check
 
-Check and report, with a proposed fix per finding. Change nothing without the user's go.
+Check and report, with a proposed fix per finding. Change nothing without the user's go. Measure, then judge: every finding names the number or the files behind it.
 
-1. **Map drift:** the folders in the map in `AGENTS.md` against the real top-level folders.
+**Every week:**
+
+1. **Map drift:** the folders in the map in `AGENTS.md` against the real top-level folders. A folder the map marks as created when needed is no finding while it does not exist.
 2. **Dead links:** `[[links]]` that point to no existing file, with the file they are in.
 3. **Empty folders and orphans:** empty folders, and notes with no link in or out.
 4. **Naming:** files and folders that break the naming in `conventions.md`.
 5. **Rollup completeness:** every finished week since setup has a `60_daily/YYYY-Www.md`, and its second line reads `Status: complete`. A rollup still on `decisions pending` after the following Tuesday is a finding: propose to run its decisions now instead of a new review. A missing rollup is a finding too.
 6. **Unasked structure:** folders, files or tag systems that were added without being in the map of `AGENTS.md` or in `conventions.md`. Propose to add them to both or to move their content into the existing folders.
-7. **Growth:** where material piles up that has no good home, propose one new folder with a name and a one-line purpose, and the files that would move. Typical candidates once there are about five notes for them: `15_clients/` (one folder per client), `30_areas/` (ongoing responsibilities without an end), `40_resources/` (reusable templates and references). Propose at most one per week. When the user agrees, create it, move the files, add the folder to the map in `AGENTS.md` and to "Where things go" in `conventions.md`.
+
+**In the first weekly review of each month, also ask whether the structure still fits:**
+
+7. **Too full:** a folder with more than about 30 files on one level, or a group of files that share a name part (the same company, person or topic). Propose a subfolder or a new top-level folder. Typical candidates: `15_clients/` (one folder per client), `30_areas/` (ongoing responsibilities without an end), `40_resources/` (reusable templates and references).
+8. **Too long:** a note of more than about 400 lines, or one with dated additions over many months. Propose splitting it (by year or by sub-topic) with links between the parts.
+9. **Misfiled:** the same kind of note landing again and again where `conventions.md` does not put it (for example client meetings in `50_notes/`). Propose a new row in "Where things go", or a new folder if item 7 also applies.
+10. **Dead:** a project or folder nobody touched for 90 days. Propose moving it to `90_archive/`. Daily notes older than a quarter go there too; weekly rollups stay.
+
+**Change one step at a time, never the whole structure.** Propose at most one structural change per week, even when several findings point the same way; list the others for the coming weeks. Never propose replacing the structure as a whole: it breaks every habit and every reference at once, which is how systems like this get abandoned. When the user agrees to a change, make it, keep `[[links]]` working (they go by file name, so moving is safe; renaming a file needs its links updated), add new folders to the map in `AGENTS.md` and to "Where things go" in `conventions.md`, and log it.
 
 **Structure check on its own.** When the user only asks to check the OS ("check my OS", "integrity check", "ist mein OS sauber"), run step 0 and this step 4, report the findings with a proposed fix each, log one line with actor `weekly-review (structure check)`, and stop. No rollup, no loop decisions.
 

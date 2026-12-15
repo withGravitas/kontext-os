@@ -68,10 +68,10 @@ CLAUDE.md                 one line: @AGENTS.md
 00_system/log.md          from assets/log.md.template
 10_context/
 20_projects/
-50_notes/
 60_daily/
-90_archive/
 ```
+
+`50_notes/` and `90_archive/` are in the map of `AGENTS.md` but are created only when the first note goes there. An empty folder nobody uses yet is noise.
 
 Fill the placeholders in the templates: `{{OS_NAME}}`, `{{OWNER_NAME}}`, `{{STORAGE}}` (for example "Google Drive, mirrored"), `{{LANGUAGE}}` (the language from step 1), `{{DATE}}` (today, YYYY-MM-DD).
 

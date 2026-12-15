@@ -23,9 +23,9 @@ CLAUDE.md          points Claude to AGENTS.md
 00_system/         conventions, log, open contradictions
 10_context/        you, your company, the people around you
 20_projects/       work with a goal and an end
-50_notes/          meetings, decisions, research
+50_notes/          meetings, decisions, research (created when needed)
 60_daily/          today's open loops and the weekly rollups
-90_archive/        finished work
+90_archive/        finished work (created when needed)
 ```
 
 `AGENTS.md` is an open convention that Claude, ChatGPT/Codex, Cursor and other agents read. The rules in it apply to every assistant: the folder is the single source of truth, assistants add and report what they wrote, contradictions go to an open list in `00_system/` for you to decide, every change leaves a line in the log.

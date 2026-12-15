@@ -17,7 +17,7 @@ Ask the questions in this order and take the first match.
 | Is it finished or dead? | `90_archive/`, keeping its name |
 | Does it contradict something already in the OS? | `00_system/tensions.md`, see below |
 
-Prefer adding to an existing file over creating a new one. Fewer, fuller notes beat many fragments.
+If the destination folder from this table does not exist yet, create it. Prefer adding to an existing file over creating a new one. Fewer, fuller notes beat many fragments.
 
 **Every addition to an existing note starts with the date**, as a line or list item of its own: `2026-12-15: Decided to postpone the launch to March; budget not approved yet.` New notes carry the date in their first lines. close-the-day finds the day's work by these dates, so an undated addition is easy to miss.
 
