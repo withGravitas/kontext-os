@@ -32,6 +32,11 @@ Eine Regel gehört nur dann in die Anweisung, wenn
 
 Typische Kandidaten: wer die Ergebnisse liest und welche Anrede gilt (du oder Sie), was nie nach außen geht, Begriffe, die das Gegenüber verwendet oder die tabu sind, Datenschutz bei Daten Dritter. Jede Leitplanke braucht eine Quelle: eine Antwort der Person in diesem Gespräch oder eine Zeile im OS. Was du vermutest, aber nicht bestätigt ist, fragst du; du rätst es nicht.
 
+**Wo die Leitplanken stehen.** Die Quelle ist immer das OS, die Projektanweisung ist nur eine Kopie.
+
+- Gilt eine Regel für die Person überall, nicht nur in diesem Thema (zum Beispiel "Zahlen zum Unternehmen nie nach außen"), gehört sie nach `10_context/me.md`. Schlag das vor und trag sie nach Zustimmung dort ein; in die Projektanweisung kommt sie dann nicht, weil die persönlichen Anweisungen und `AGENTS.md` ohnehin auf `me.md` verweisen.
+- Projektspezifische Leitplanken schreibst du als eigenen Abschnitt `## Leitplanken` in die Projektnotiz, eine Regel pro Zeile, datiert wie `conventions.md` es beschreibt. So kennt sie jeder Assistent, der die Notiz liest, auch in einem anderen Projekt, auf dem Handy oder in einem anderen Assistenten.
+
 ## 4. Die Anweisung schreiben
 
 Drei Abschnitte, in der Sprache des OS, insgesamt etwa 800 bis 1.500 Zeichen:
@@ -47,7 +52,8 @@ Ergebnisse, Entscheidungen und offene Punkte kommen vor Gesprächsende in die Pr
 Ohne Zugriff auf den Ordner: im <Google Drive / OneDrive>-Connector nur im Ordner "<OS-Ordner>" suchen und am Ende einen Block "Fürs OS" ausgeben.
 
 # Leitplanken
-- <zwei bis fünf Regeln aus Schritt 3>
+- <die Zeilen aus dem Abschnitt "Leitplanken" der Projektnotiz, wörtlich>
+Was in der Projektnotiz zusätzlich unter Leitplanken steht, gilt ebenso.
 ```
 
 Lass weg, was Stand, Termin, Personenliste oder Aufgabenliste ist, und alles, was schon in `AGENTS.md` oder in den persönlichen Anweisungen steht. Miss die Länge und nenn sie.
@@ -61,7 +67,7 @@ Lass weg, was Stand, Termin, Personenliste oder Aufgabenliste ist, und alles, wa
 
 ## Anweisung aktualisieren
 
-Sagt die Person, die Anweisung sei veraltet oder zu lang: Lies den Abschnitt in der Projektnotiz und die Notiz selbst, korrigier nur, was in "Worum es geht", "Quellen" oder "Leitplanken" falsch ist oder fehlt, und streich, was die beiden Tests aus Schritt 3 nicht besteht. Ein neuer Stand allein ist nie ein Grund für eine neue Anweisung, denn sie verweist auf die Projektnotiz.
+Sagt die Person, die Anweisung sei veraltet oder zu lang: Lies die Projektnotiz, korrigier nur, was in "Worum es geht", "Quellen" oder "Leitplanken" falsch ist oder fehlt, und streich, was die beiden Tests aus Schritt 3 nicht besteht. Ändert sich eine Leitplanke, änderst du zuerst den Abschnitt `## Leitplanken` in der Notiz und gibst danach die Anweisung neu aus, damit Quelle und Kopie gleich bleiben. Sag der Person, dass sie den neuen Text ins Projekt kopieren muss. Ein neuer Stand allein ist nie ein Grund für eine neue Anweisung, denn sie verweist auf die Projektnotiz.
 
 ## Regeln
 
