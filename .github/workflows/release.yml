@@ -19,9 +19,12 @@ jobs:
           v=$(python3 -c "import json;print(json.load(open('.claude-plugin/plugin.json'))['version'])")
           t="${{ github.event.release.tag_name }}"
           if [ "v$v" != "$t" ]; then echo "Tag $t does not match plugin version $v"; exit 1; fi
-      - name: Build shared-context-plugin.plugin
-        run: zip -r shared-context-plugin.plugin . -x ".git/*" ".github/*" "dist/*" "*.DS_Store"
+      - name: Build kontext-os.plugin
+        run: |
+          zip -r kontext-os.plugin . -x ".git/*" ".github/*" "dist/*" "*.DS_Store"
+          # Transition: old download links ask for shared-context-plugin.plugin
+          cp kontext-os.plugin shared-context-plugin.plugin
       - name: Attach to release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "${{ github.event.release.tag_name }}" shared-context-plugin.plugin --clobber
+        run: gh release upload "${{ github.event.release.tag_name }}" kontext-os.plugin shared-context-plugin.plugin --clobber

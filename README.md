@@ -1,6 +1,8 @@
-# shared-context-plugin
+# Kontext-OS
 
-Jeder KI-Assistent führt sein eigenes Gedächtnis. Claude kennt einen Teil Ihrer Arbeit, ChatGPT einen anderen, und jedes neue Tool beginnt bei null. Dieses Plugin gibt allen denselben Kontext: einen Ordner mit einfachen Textdateien auf Ihrem Computer, den jeder Assistent zuerst liest und aktuell hält.
+Für Geschäftsführende und Führungskräfte, die mit mehreren KI-Assistenten arbeiten.
+
+Jeder KI-Assistent führt sein eigenes Gedächtnis. Claude kennt einen Teil Ihrer Arbeit, ChatGPT einen anderen, und jedes neue Tool beginnt bei null. Kontext-OS gibt allen denselben Kontext: einen Ordner mit einfachen Textdateien auf Ihrem Computer, den jeder Assistent zuerst liest und aktuell hält.
 
 Wir haben es bei [Gravitas](https://withgravitas.de) aus dem System gebaut, mit dem wir unser eigenes Unternehmen führen, reduziert auf vier Skills und einen Ordner.
 
@@ -41,22 +43,22 @@ Das OS enthält nur Text. PDFs, Office-Dateien und Bilder liegen in einem Dateio
 
 **Claude-Desktop-App**
 
-[Plugin-Datei herunterladen](https://github.com/withGravitas/shared-context-plugin/releases/latest/download/shared-context-plugin.plugin) (immer die neueste Version) und in den Plugin-Einstellungen der App hochladen.
+[Plugin-Datei herunterladen](https://github.com/withGravitas/kontext-os/releases/latest/download/kontext-os.plugin) (immer die neueste Version) und in den Plugin-Einstellungen der App hochladen.
 
 **Claude Code**
 
 ```
-/plugin marketplace add withGravitas/shared-context-plugin
-/plugin install shared-context-plugin@withgravitas
+/plugin marketplace add withGravitas/kontext-os
+/plugin install kontext-os@withgravitas
 ```
 
 **ChatGPT / Codex**
 
 ```
-codex plugin marketplace add withGravitas/shared-context-plugin
+codex plugin marketplace add withGravitas/kontext-os
 ```
 
-Danach "Gemeinsamer Kontext" im Plugin-Verzeichnis der ChatGPT-Desktop-App installieren.
+Danach "Kontext-OS" im Plugin-Verzeichnis der ChatGPT-Desktop-App installieren.
 
 In beiden Assistenten starten Sie mit "Richte mein OS ein".
 

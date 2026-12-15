@@ -9,7 +9,7 @@ Leg ab, was festgehalten werden soll, jetzt und an der richtigen Stelle. Das ist
 
 ## 1. Das OS finden
 
-Das OS ist der Ordner mit einer `AGENTS.md`, die die Zeile `shared-context-plugin` enthält, neben einem Ordner `00_system`. Such in den Ordnern, die du erreichst. Findest du keinen, sag, dass du das OS von hier nicht erreichst, und gib den Eintrag als kurzen Markdown-Block aus, mit der Datei, in die er gehört, damit die Person ihn später aus einer Session mit dem Ordner speichern kann. Dann hörst du auf.
+Das OS ist der Ordner mit einer `AGENTS.md`, die `kontext-os` enthält (in älteren Installationen `shared-context-plugin`), neben einem Ordner `00_system`. Such in den Ordnern, die du erreichst. Findest du keinen, sag, dass du das OS von hier nicht erreichst, und gib den Eintrag als kurzen Markdown-Block aus, mit der Datei, in die er gehört, damit die Person ihn später aus einer Session mit dem Ordner speichern kann. Dann hörst du auf.
 
 Findest du es, liest du zuerst `AGENTS.md` und `00_system/conventions.md`. Die Konventionen entscheiden, wohin etwas gehört, nicht dieser Skill. Sprich mit der Person und schreib ins OS in der Sprache, die `AGENTS.md` nennt. Die Abschnitts-, Spalten- und Statusnamen in diesem Skill sind die deutschen Standardnamen; verwende immer die Namen aus "Namen, nach denen die Skills suchen" in `00_system/conventions.md`, sie können übersetzt sein.
 

@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Offene Plugins von Gravitas.",
-    "version": "0.6.0"
+    "version": "0.7.0"
   },
   "plugins": [
     {
-      "name": "shared-context-plugin",
+      "name": "kontext-os",
       "source": "./",
-      "description": "Ein Markdown-Kontext-OS, das alle Ihre KI-Assistenten teilen: Einrichtung, Merken, Tagesabschluss, Wochenreview."
+      "description": "Kontext-OS: ein gemeinsames Gedächtnis für alle Ihre KI-Assistenten. Einrichtung, Merken, Tagesabschluss, Wochenreview."
     }
   ]
 }

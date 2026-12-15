@@ -1,15 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "shared-context-plugin",
-  "version": "0.6.0",
-  "description": "Ein gemeinsames Kontext-OS aus Markdown-Dateien, das Claude, ChatGPT und andere KI-Assistenten lesen und pflegen. Vier Skills: os-setup, capture, close-the-day, weekly-review.",
+  "name": "kontext-os",
+  "version": "0.7.0",
+  "description": "Kontext-OS: ein gemeinsames Gedächtnis aus Markdown-Dateien, das Claude, ChatGPT und andere KI-Assistenten lesen und pflegen. Für Geschäftsführende und Führungskräfte. Vier Skills: os-setup, capture, close-the-day, weekly-review.",
   "author": {
     "name": "Gravitas GmbH",
     "email": "mario.ottmann@withgravitas.de",
     "url": "https://withgravitas.de"
   },
-  "homepage": "https://github.com/withGravitas/shared-context-plugin",
-  "repository": "https://github.com/withGravitas/shared-context-plugin",
+  "homepage": "https://github.com/withGravitas/kontext-os",
+  "repository": "https://github.com/withGravitas/kontext-os",
   "license": "MIT",
   "keywords": [
     "second-brain",
@@ -22,8 +22,8 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Gemeinsamer Kontext",
-        "shortDescription": "Ein Markdown-OS, das alle Ihre KI-Assistenten teilen",
+        "displayName": "Kontext-OS",
+        "shortDescription": "Ein gemeinsames Gedächtnis für alle Ihre KI-Assistenten",
         "developerName": "Gravitas",
         "category": "Productivity",
         "websiteURL": "https://withgravitas.de",

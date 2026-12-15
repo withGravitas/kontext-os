@@ -1,11 +1,19 @@
 {
   "name": "withgravitas",
-  "interface": { "displayName": "Gravitas" },
+  "interface": {
+    "displayName": "Gravitas"
+  },
   "plugins": [
     {
-      "name": "shared-context-plugin",
-      "source": { "source": "url", "url": "https://github.com/withGravitas/shared-context-plugin.git" },
-      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "name": "kontext-os",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/withGravitas/kontext-os.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
       "category": "Productivity"
     }
   ]

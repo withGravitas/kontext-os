@@ -9,7 +9,7 @@ Ein kurzer, entschiedener Durchlauf einmal pro Woche. Die Entscheidungen zu den 
 
 ## 0. Das OS finden
 
-Das OS ist der Ordner mit einer `AGENTS.md`, die die Zeile `shared-context-plugin` enthält, neben einem Ordner `00_system`. Erreichst du es nicht, sag das und hör auf. Lies zuerst `AGENTS.md` und `00_system/conventions.md`.
+Das OS ist der Ordner mit einer `AGENTS.md`, die `kontext-os` enthält (in älteren Installationen `shared-context-plugin`), neben einem Ordner `00_system`. Erreichst du es nicht, sag das und hör auf. Lies zuerst `AGENTS.md` und `00_system/conventions.md`.
 
 ## 1. Die Woche lesen
 

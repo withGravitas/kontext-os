@@ -11,7 +11,7 @@ Wenn du die Person zwischen festen Optionen wählen lässt, nutze Auswahlknöpfe
 
 ## Schritt 0: Gibt es schon ein OS?
 
-Such in den Ordnern, die du erreichst, nach einer Datei `AGENTS.md`, die die Zeile `shared-context-plugin` enthält und neben einem Ordner `00_system` liegt. Findest du eine, richte kein zweites OS ein. Sag der Person, wo es liegt, und biete stattdessen das weekly-review an, das auch die Struktur prüft. Hör hier auf, es sei denn, sie will ausdrücklich ein neues an anderer Stelle.
+Such in den Ordnern, die du erreichst, nach einer Datei `AGENTS.md`, die `kontext-os` enthält (in älteren Installationen `shared-context-plugin`) und neben einem Ordner `00_system` liegt. Findest du eine, richte kein zweites OS ein. Sag der Person, wo es liegt, und biete stattdessen das weekly-review an, das auch die Struktur prüft. Hör hier auf, es sei denn, sie will ausdrücklich ein neues an anderer Stelle.
 
 ## Schritt 1: die Sprache
 
@@ -77,7 +77,7 @@ CLAUDE.md                 eine Zeile: @AGENTS.md
 
 Füll die Platzhalter in den Vorlagen: `{{OS_NAME}}`, `{{OWNER_NAME}}`, `{{STORAGE}}` (zum Beispiel "Google Drive, gespiegelt"), `{{LANGUAGE}}` (die Sprache aus Schritt 1), `{{DATE}}` (heute, JJJJ-MM-TT), `{{OS_FOLDER}}` (der Ordnername, zum Beispiel `anna-os`).
 
-Ist die Sprache nicht Deutsch, übersetzt du die Vorlagen beim Schreiben: allen Fließtext, alle Überschriften und Tabellentexte, und in `conventions.md` die rechte Spalte von "Namen, nach denen die Skills suchen" zusammen mit dem Aufbau der Tagesnotiz, der diese Namen verwendet. Unverändert bleiben: Ordner- und Dateinamen, Pfade in Backticks, `[[Links]]` und die letzte Zeile von `AGENTS.md`, die shared-context-plugin nennt (an ihr finden die Skills das OS). Leg keine weiteren Ordner an. Das weekly-review schlägt neue vor, sobald es Material dafür gibt; ein leerer Ordner, den niemand versteht, ist der schnellste Weg, dass jemand das System nicht mehr benutzt.
+Ist die Sprache nicht Deutsch, übersetzt du die Vorlagen beim Schreiben: allen Fließtext, alle Überschriften und Tabellentexte, und in `conventions.md` die rechte Spalte von "Namen, nach denen die Skills suchen" zusammen mit dem Aufbau der Tagesnotiz, der diese Namen verwendet. Unverändert bleiben: Ordner- und Dateinamen, Pfade in Backticks, `[[Links]]` und die letzte Zeile von `AGENTS.md`, die kontext-os nennt (an ihr finden die Skills das OS). Leg keine weiteren Ordner an. Das weekly-review schlägt neue vor, sobald es Material dafür gibt; ein leerer Ordner, den niemand versteht, ist der schnellste Weg, dass jemand das System nicht mehr benutzt.
 
 `CLAUDE.md` gibt es, damit Claude dieselben Anweisungen findet wie jeder andere Assistent. Schreib nie Regeln hinein; die gehören in `AGENTS.md`.
 

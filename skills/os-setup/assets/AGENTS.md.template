@@ -2,7 +2,7 @@
 
 Dieser Ordner ist das Kontext-OS von {{OWNER_NAME}}: wer {{OWNER_NAME}} ist, woran {{OWNER_NAME}} arbeitet, mit wem, was entschieden wurde und was noch offen ist. Er besteht aus einfachem Markdown, damit jeder KI-Assistent ihn lesen kann, und er ist die einzige maßgebliche Quelle. Was ein Assistent in seinem eigenen Gedächtnis hält, ist ein Zwischenspeicher; im Zweifel gilt dieser Ordner.
 
-Eingerichtet am {{DATE}} mit shared-context-plugin. Speicher: {{STORAGE}}. Sprache: {{LANGUAGE}}. Assistenten schreiben Notizen in dieser Sprache und antworten in ihr.
+Eingerichtet am {{DATE}} mit Kontext-OS. Speicher: {{STORAGE}}. Sprache: {{LANGUAGE}}. Assistenten schreiben Notizen in dieser Sprache und antworten in ihr.
 
 ## Zuerst lesen
 
@@ -42,4 +42,4 @@ Leg keine neuen Ordner auf oberster Ebene an. Das Wochenreview schlägt einen vo
 | Abends | "Tagesabschluss" | close-the-day: holt das Wichtige des Tages ins OS und aktualisiert die offenen Punkte |
 | Wöchentlich | "Wochenreview" | weekly-review: verlangt eine Entscheidung zu jedem Punkt, der älter als sieben Tage ist, und prüft die Struktur |
 
-Erstellt mit [shared-context-plugin](https://github.com/withGravitas/shared-context-plugin) von Gravitas (withgravitas.de).
+Erstellt mit [Kontext-OS](https://github.com/withGravitas/kontext-os) (kontext-os) von Gravitas (withgravitas.de).
