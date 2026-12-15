@@ -25,6 +25,17 @@ Ab hier gilt die Antwort für alles: jede Frage, jede Notiz, den Text von `AGENT
 
 Die Vorlagen in `assets/` sind auf Deutsch. Bei einer anderen Sprache übersetzt du sie beim Schreiben, siehe Schritt 4.
 
+### Bevor es losgeht: was das OS leistet und was gleich passiert
+
+Erklär der Person, sobald die Sprache feststeht, in wenigen kurzen Absätzen, worauf sie sich einlässt. Halte dich an diesen Inhalt, in deinen Worten und in der gewählten Sprache:
+
+- **Warum:** Jeder KI-Assistent führt heute sein eigenes Gedächtnis. Das OS ist ein Ordner mit Textdateien auf ihrem Computer, den jeder Assistent zuerst liest und aktuell hält: Claude, ChatGPT und andere. Was sie einem Assistenten erzählt, wissen damit alle, und sie muss sich nicht wiederholen.
+- **Was gleich passiert,** als kurze nummerierte Liste: Name festlegen, Speicherort wählen und prüfen, Ordner anlegen, fünf kurze Fragen zu ihr und ihrer Arbeit, zwei kurze Texte für Claude und ChatGPT einfügen, die Zeiten für den Abend- und den Wochenlauf festlegen.
+- **Dauer und was sie braucht:** etwa fünfzehn Minuten, Zugriff auf den Ordner, in dem das OS liegen soll, und die Einstellungen ihres Assistenten, um zwei Texte einzufügen.
+- **Danach:** Im Alltag reichen drei Sätze ("Merk dir das", "Tagesabschluss", "Wochenreview"); alles andere läuft im Hintergrund.
+
+Frag dann, ob es losgehen kann. Ein kurzes Ja reicht.
+
 ## Schritt 2: der Name
 
 Frag, wie das OS heißen soll. Schlag einen Namen aus dem Vornamen vor, zum Beispiel "Anna OS", und übernimm, was die Person schreibt. Der Name steht in `AGENTS.md` und in den Anweisungstexten. Bilde daraus einen Ordnernamen in Kleinbuchstaben mit Bindestrichen, zum Beispiel `anna-os`.
@@ -143,12 +154,28 @@ Kann deine Umgebung keine geplanten Aufgaben anlegen, sag das und biete stattdes
 
 Leg die heutige Tagesnotiz `60_daily/JJJJ-MM-TT.md` mit dem Aufbau aus `00_system/conventions.md` und einer leeren Tabelle der offenen Punkte an. Schreib die erste Zeile in `00_system/log.md`.
 
-Sag der Person dann in drei kurzen Zeilen die einzigen drei Dinge, die sie sich merken muss:
+Fass dann für die Person zusammen, was sie jetzt hat, kurz und als Tabelle oder Liste:
 
-- **"Merk dir das"** (capture) legt etwas sofort an der richtigen Stelle ab.
-- **"Tagesabschluss"** (close-the-day) holt das Wichtige des Tages ins OS; läuft abends auch von selbst.
-- **"Wochenreview"** (weekly-review) entscheidet, was noch offen ist, und hält die Struktur sauber; läuft einmal pro Woche auch von selbst.
+1. **Wo das OS liegt** (Ordner und Speicher) und was eingerichtet ist: persönliche Anweisungen, Projekt, Connector, geplante Läufe.
+2. **Was sie sagen kann**, jeweils mit einem Satz, was passiert:
 
-Bei einer anderen Sprache als Deutsch nennst du die Sätze in dieser Sprache ("Remember this", "Close the day", "Weekly review"); die Skills verstehen beide.
+| Sie sagen | Was passiert |
+|---|---|
+| "Merk dir das" | capture: legt etwas sofort an der richtigen Stelle ab |
+| "Tagesabschluss" | close-the-day: holt das Wichtige des Tages ins OS und pflegt die offenen Punkte |
+| "Wochenreview" | weekly-review: holt zu jedem Punkt, der älter als sieben Tage ist, eine Entscheidung ein und hält die Struktur sauber |
+| "Neues Projekt" | new-project: legt ein Thema an und schreibt die Anweisung für ein eigenes Projekt im Assistenten |
 
-Nenn den OS-Ordner und wo er liegt, und zähl auf, was eingerichtet ist: persönliche Anweisungen, Projekt, Connector, geplante Läufe. Sonst nichts.
+3. **Was von selbst läuft:** die beiden geplanten Läufe mit Tag und Uhrzeit, und dass Assistenten Entscheidungen und offene Punkte schon vor Gesprächsende ins OS schreiben.
+
+Bei einer anderen Sprache als Deutsch nennst du die Sätze in dieser Sprache ("Remember this", "Close the day", "Weekly review", "New project"); die Skills verstehen beide.
+
+### Vorschlag: ein eigenes Projekt
+
+Schau zum Schluss auf die Projekte aus dem Startinterview. Ein eigenes Projekt im Assistenten lohnt sich, wenn mindestens eines davon zutrifft:
+
+- Ergebnisse gehen nach außen (an Kundschaft, Aufsichtsrat, Partner), sodass Anrede und "was nie rausgeht" bei jedem Prompt gelten müssen.
+- Das Thema ist vertraulich (Personal, Verhandlung, Zahlen).
+- Das Thema läuft über Wochen mit vielen Gesprächen.
+
+Nenn höchstens zwei solche Projekte, jedes mit einem Satz, warum. Frag dann: "Soll ich für eines davon jetzt die Projektanweisung schreiben?" Bei Ja führst du new-project für dieses eine Projekt aus; die Projektnotiz aus dem Interview gibt es schon, die Rückfragen fallen also kurz aus. Die übrigen nennst du in einer Zeile für später ("jederzeit mit 'Neues Projekt'"). Trifft auf kein Projekt etwas davon zu, lässt du diesen Vorschlag weg.
