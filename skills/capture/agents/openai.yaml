@@ -1,6 +1,6 @@
 interface:
-  display_name: "Remember this"
-  short_description: "Save something to the right place in your OS"
-  default_prompt: "Remember this."
+  display_name: "Merk dir das"
+  short_description: "Etwas sofort an der richtigen Stelle im OS ablegen"
+  default_prompt: "Merk dir das."
 policy:
   allow_implicit_invocation: true

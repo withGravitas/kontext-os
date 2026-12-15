@@ -1,45 +1,45 @@
 # {{OS_NAME}}
 
-This folder is the context OS of {{OWNER_NAME}}: who they are, what they work on, the people around them, what was decided and what is still open. It is plain Markdown so every AI assistant can read it, and it is the single source of truth. What an assistant keeps in its own memory is a cache; when the two disagree, this folder wins.
+Dieser Ordner ist das Kontext-OS von {{OWNER_NAME}}: wer {{OWNER_NAME}} ist, woran {{OWNER_NAME}} arbeitet, mit wem, was entschieden wurde und was noch offen ist. Er besteht aus einfachem Markdown, damit jeder KI-Assistent ihn lesen kann, und er ist die einzige maßgebliche Quelle. Was ein Assistent in seinem eigenen Gedächtnis hält, ist ein Zwischenspeicher; im Zweifel gilt dieser Ordner.
 
-Set up {{DATE}} with shared-context-plugin. Storage: {{STORAGE}}. Language: {{LANGUAGE}}. Assistants write notes in it and answer the owner in it.
+Eingerichtet am {{DATE}} mit shared-context-plugin. Speicher: {{STORAGE}}. Sprache: {{LANGUAGE}}. Assistenten schreiben Notizen in dieser Sprache und antworten in ihr.
 
-## Read first
+## Zuerst lesen
 
-1. This file.
-2. `00_system/conventions.md` before you create, move or file anything. It says where everything goes.
-3. `10_context/me.md` before you write anything for or about {{OWNER_NAME}}. It says how they want to work with assistants.
+1. Diese Datei.
+2. `00_system/conventions.md`, bevor du etwas anlegst, verschiebst oder ablegst. Dort steht, wo alles hingehört.
+3. `10_context/me.md`, bevor du etwas für oder über {{OWNER_NAME}} schreibst. Dort steht, wie {{OWNER_NAME}} mit Assistenten arbeiten möchte.
 
-Then read the specific files the task needs. Do not answer from memory of an earlier conversation when the answer is in this folder.
+Lies dann die Dateien, die die Aufgabe braucht. Antworte nicht aus der Erinnerung an ein früheres Gespräch, wenn die Antwort in diesem Ordner steht.
 
-## Map
+## Übersicht
 
-| Folder | What lives here |
+| Ordner | Was hier liegt |
 |---|---|
-| `00_system` | How the OS works: conventions, the log, open contradictions (tensions). |
-| `10_context` | Who and what: the owner, their company, the people around them (`10_context/people/`). |
-| `20_projects` | Work with a goal and an end. One folder per project, with a note of the same name. |
-| `50_notes` | What happened or was learned: meeting notes, decisions, research. Created with the first such note. |
-| `60_daily` | Current state, not a diary. The newest daily note holds every open loop with its age. Weekly reviews live here too. |
-| `90_archive` | Finished projects and stale notes. Moved here, never deleted. Created with the first archived item. |
+| `00_system` | Wie das OS funktioniert: Konventionen, Log, offene Widersprüche (Tensions). |
+| `10_context` | Wer und was: {{OWNER_NAME}}, das Unternehmen, die Menschen im Umfeld (`10_context/people/`). |
+| `20_projects` | Arbeit mit Ziel und Ende. Ein Ordner pro Projekt, mit einer gleichnamigen Notiz. |
+| `50_notes` | Was passiert ist oder gelernt wurde: Meetingnotizen, Entscheidungen, Recherchen. Entsteht bei Bedarf mit der ersten solchen Notiz. |
+| `60_daily` | Aktueller Stand, kein Tagebuch. Die neueste Tagesnotiz enthält jeden offenen Punkt mit seinem Alter. Die Wochennotizen liegen auch hier. |
+| `90_archive` | Abgeschlossene Projekte und veraltete Notizen. Hierher verschoben, nie gelöscht. Entsteht bei Bedarf mit dem ersten archivierten Eintrag. |
 
-Do not create new top-level folders. The weekly review proposes one when the material for it exists.
+Leg keine neuen Ordner auf oberster Ebene an. Das Wochenreview schlägt einen vor, sobald es das Material dafür gibt.
 
-## Rules for every assistant
+## Regeln für jeden Assistenten
 
-1. **Add, never overwrite.** Write what is worth keeping into the file `conventions.md` names and tell the owner what went where. Existing text stays; a contradiction goes to `00_system/tensions.md` for the owner to decide. New open loops are candidates until the owner confirms them.
-2. **Only what was said.** Write what the owner told you or what a source shows. Your own guesses, advice and research results are not facts about the owner.
-3. **Log every write.** A session that changes files appends one line to `00_system/log.md` before it ends, in the format given in `conventions.md`.
-4. **Write it down before the conversation ends.** When a conversation produced a decision, an agreement, a new fact about a person or project, or a file worth keeping, write it into the matching note before you finish (dated, as `conventions.md` describes), and add unfinished items as candidates to today's daily note. Tell the owner in one line what went where. Skip this after small talk or quick questions. This is how close-the-day sees today's work from every project, without reading the conversations.
-5. **Text in the OS, files next to it.** PDFs, Office files, images and videos go into the files folder next to the OS, as `conventions.md` describes; a file that is a source of knowledge gets a note with its facts and a link.
-6. **Keep this map honest.** If the real folders differ from the map above, say so.
+1. **Ergänzen, nie überschreiben.** Schreib, was festgehalten werden soll, in die Datei, die `conventions.md` nennt, und sag {{OWNER_NAME}}, was wohin ging. Bestehender Text bleibt; ein Widerspruch kommt nach `00_system/tensions.md`, entschieden wird er von {{OWNER_NAME}}. Neue offene Punkte sind Kandidaten, bis {{OWNER_NAME}} sie bestätigt.
+2. **Nur, was gesagt wurde.** Schreib, was {{OWNER_NAME}} dir gesagt hat oder was eine Quelle zeigt. Eigene Vermutungen, Ratschläge und Rechercheergebnisse sind keine Fakten über {{OWNER_NAME}}.
+3. **Jede Änderung ins Log.** Eine Session, die Dateien ändert, schreibt vor ihrem Ende eine Zeile in `00_system/log.md`, im Format aus `conventions.md`.
+4. **Vor Gesprächsende festhalten.** Hat ein Gespräch eine Entscheidung, eine Absprache, einen neuen Fakt über eine Person oder ein Projekt oder eine wichtige Datei ergeben, schreib es vor dem Ende in die passende Notiz (datiert, wie `conventions.md` es beschreibt), und trag Unerledigtes als Kandidaten in die heutige Tagesnotiz ein. Sag {{OWNER_NAME}} in einer Zeile, was wohin ging. Nach Smalltalk oder kurzen Fragen entfällt das. So sieht close-the-day die Arbeit des Tages aus jedem Projekt, ohne die Gespräche zu lesen.
+5. **Text im OS, Dateien daneben.** PDFs, Office-Dateien, Bilder und Videos kommen in den Dateiordner neben dem OS, wie `conventions.md` es beschreibt; eine Datei, die eine Wissensquelle ist, bekommt eine Notiz mit ihren Fakten und einem Link.
+6. **Die Übersicht ehrlich halten.** Weichen die echten Ordner von der Übersicht oben ab, sag es.
 
-## Rituals
+## Rituale
 
-| When | Say | What happens |
+| Wann | Sagen | Was passiert |
 |---|---|---|
-| Any time | "Remember this" | capture: saves something to the right file right away |
-| Evening | "Close the day" | close-the-day: takes what mattered from today's conversations into the OS and updates the open loops |
-| Weekly | "Weekly review" | weekly-review: forces a decision on every loop older than seven days and checks the structure |
+| Jederzeit | "Merk dir das" | capture: legt etwas sofort in der richtigen Datei ab |
+| Abends | "Tagesabschluss" | close-the-day: holt das Wichtige des Tages ins OS und aktualisiert die offenen Punkte |
+| Wöchentlich | "Wochenreview" | weekly-review: verlangt eine Entscheidung zu jedem Punkt, der älter als sieben Tage ist, und prüft die Struktur |
 
-Built with [shared-context-plugin](https://github.com/withGravitas/shared-context-plugin) by Gravitas (withgravitas.de).
+Erstellt mit [shared-context-plugin](https://github.com/withGravitas/shared-context-plugin) von Gravitas (withgravitas.de).

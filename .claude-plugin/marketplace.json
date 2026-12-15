@@ -5,14 +5,14 @@
     "email": "mario.ottmann@withgravitas.de"
   },
   "metadata": {
-    "description": "Open plugins by Gravitas.",
-    "version": "0.5.1"
+    "description": "Offene Plugins von Gravitas.",
+    "version": "0.6.0"
   },
   "plugins": [
     {
       "name": "shared-context-plugin",
       "source": "./",
-      "description": "One Markdown context OS that all your AI assistants share: setup, capture, close-the-day, weekly-review."
+      "description": "Ein Markdown-Kontext-OS, das alle Ihre KI-Assistenten teilen: Einrichtung, Merken, Tagesabschluss, Wochenreview."
     }
   ]
 }

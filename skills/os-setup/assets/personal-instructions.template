@@ -1,5 +1,5 @@
-My working context lives in my OS "{{OS_NAME}}", a folder of Markdown files at {{OS_PATH}}. It is the source of truth about me, my work and the people around me.
-- When you can open that folder, read its AGENTS.md first and follow it.
-- When you cannot open it, search {{STORAGE_SERVICE}} only inside the folder "{{OS_FOLDER}}" before you answer about my work.
-- Before our conversation ends, put decisions, agreements and open items into the OS: write them into the matching note if you can open the folder, otherwise end with a short block "For the OS" that I can save later.
-- If the OS is not reachable at all, say so instead of answering from memory.
+Mein Arbeitskontext liegt in meinem OS "{{OS_NAME}}", einem Ordner mit Markdown-Dateien unter {{OS_PATH}}. Er ist die maßgebliche Quelle über mich, meine Arbeit und die Menschen in meinem Umfeld.
+- Wenn du diesen Ordner öffnen kannst, lies zuerst seine AGENTS.md und halte dich daran.
+- Wenn du ihn nicht öffnen kannst, durchsuche {{STORAGE_SERVICE}} nur im Ordner "{{OS_FOLDER}}", bevor du zu meiner Arbeit antwortest.
+- Bring vor dem Ende unseres Gesprächs Entscheidungen, Absprachen und offene Punkte ins OS: Schreib sie in die passende Notiz, wenn du den Ordner öffnen kannst, sonst gib am Ende einen kurzen Block "Fürs OS" aus, den ich später speichern kann.
+- Wenn das OS gar nicht erreichbar ist, sag das, statt aus dem Gedächtnis zu antworten.

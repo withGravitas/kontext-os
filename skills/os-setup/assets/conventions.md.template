@@ -1,101 +1,101 @@
-# Conventions
+# Konventionen
 
-The rules that keep {{OS_NAME}} in order. Every skill and every assistant reads this file before it files anything. Change a rule here once and every assistant follows it.
+Die Regeln, die {{OS_NAME}} in Ordnung halten. Jeder Skill und jeder Assistent liest diese Datei, bevor er etwas ablegt. Eine Regel, die hier einmal geändert wird, gilt für jeden Assistenten.
 
-## Where things go
+## Wo etwas hingehört
 
-Ask the questions in this order and take the first match.
+Stell die Fragen in dieser Reihenfolge und nimm den ersten Treffer.
 
-| Question | Destination |
+| Frage | Ziel |
 |---|---|
-| Is it about the owner: role, background, preferences, how they want to work with assistants? | `10_context/me.md` |
-| Is it about their company or organisation: what it does, offers, strategy, facts? | `10_context/<company-slug>.md` |
-| Is it about a person? | `10_context/people/<firstname-lastname>.md` |
-| Does it belong to a piece of work with a goal and an end? | `20_projects/<project-slug>/` |
-| Did it happen or was it learned: a meeting, a decision, research? | `50_notes/` |
-| Is it unfinished, undated and would otherwise be forgotten? | the Open loops table in today's `60_daily/YYYY-MM-DD.md` |
-| Is it finished or dead? | `90_archive/`, keeping its name |
-| Does it contradict something already in the OS? | `00_system/tensions.md`, see below |
+| Geht es um die Person selbst: Rolle, Hintergrund, Vorlieben, Arbeitsweise mit Assistenten? | `10_context/me.md` |
+| Geht es um das Unternehmen oder die Organisation: was sie macht, anbietet, plant, Fakten? | `10_context/<firmenname>.md` |
+| Geht es um einen Menschen? | `10_context/people/<vorname-nachname>.md` |
+| Gehört es zu einer Arbeit mit Ziel und Ende? | `20_projects/<projektname>/` |
+| Ist es passiert oder wurde es gelernt: ein Meeting, eine Entscheidung, eine Recherche? | `50_notes/` |
+| Ist es unerledigt, ohne Datum und würde sonst vergessen? | die Tabelle "Offene Punkte" in der heutigen `60_daily/JJJJ-MM-TT.md` |
+| Ist es abgeschlossen oder tot? | `90_archive/`, mit seinem bisherigen Namen |
+| Widerspricht es etwas, das schon im OS steht? | `00_system/tensions.md`, siehe unten |
 
-If the destination folder from this table does not exist yet, create it. Prefer adding to an existing file over creating a new one. Fewer, fuller notes beat many fragments.
+Gibt es den Zielordner aus dieser Tabelle noch nicht, leg ihn an. Ergänze lieber eine bestehende Datei, als eine neue anzulegen. Wenige, volle Notizen sind besser als viele Bruchstücke.
 
-**Every addition to an existing note starts with the date**, as a line or list item of its own: `2026-12-15: Decided to postpone the launch to March; budget not approved yet.` New notes carry the date in their first lines. close-the-day finds the day's work by these dates, so an undated addition is easy to miss.
+**Jeder Nachtrag in einer bestehenden Notiz beginnt mit dem Datum**, als eigene Zeile oder eigener Listenpunkt: `2026-12-15: Launch auf März verschoben; Budget noch nicht freigegeben.` Neue Notizen tragen das Datum in ihren ersten Zeilen. close-the-day findet die Arbeit des Tages über diese Daten; ein Nachtrag ohne Datum geht leicht unter.
 
-## Text in the OS, files next to it
+## Text im OS, Dateien daneben
 
-The OS holds text, so every assistant can search and read it, on the computer and on the phone: `.md` notes, plus `.csv` for tables an assistant should read. PDFs, Office files (Word, Excel, PowerPoint), images and videos go into the files folder `{{OS_FOLDER}}-files/` next to the OS folder, on the same storage; create it with the first file. If the owner already keeps documents in a folder of their own, link there instead.
+Das OS enthält Text, damit jeder Assistent ihn durchsuchen und lesen kann, am Computer und auf dem Handy: `.md`-Notizen, dazu `.csv` für Tabellen, die ein Assistent lesen soll. PDFs, Office-Dateien (Word, Excel, PowerPoint), Bilder und Videos kommen in den Dateiordner `{{OS_FOLDER}}-files/` neben dem OS-Ordner, auf demselben Speicher; er entsteht mit der ersten Datei. Hat die Person für Dokumente schon eine eigene Ablage, verlinkst du stattdessen dorthin.
 
-- The note links to the file. A file an assistant creates (a PDF, a deck, a spreadsheet) goes straight into the files folder.
-- **A file that is a source of knowledge gets a note.** A contract, an offer, minutes, a report: the note holds the facts that matter (who, what, amounts, dates, decisions) and the link to the file. Then every assistant finds the content without opening the file.
-- One exception: an image that belongs to a note and has no text source may sit next to the note, if the note says why.
+- Die Notiz verlinkt auf die Datei. Eine Datei, die ein Assistent erzeugt (ein PDF, eine Präsentation, eine Tabelle), kommt direkt in den Dateiordner.
+- **Eine Datei, die eine Wissensquelle ist, bekommt eine Notiz.** Ein Vertrag, ein Angebot, ein Protokoll, ein Bericht: Die Notiz enthält die wichtigen Fakten (wer, was, Beträge, Termine, Entscheidungen) und den Link zur Datei. So findet jeder Assistent den Inhalt, ohne die Datei zu öffnen.
+- Eine Ausnahme: Ein Bild, das zu einer Notiz gehört und keine Textquelle hat, darf neben der Notiz liegen, wenn die Notiz den Grund nennt.
 
-## Naming
+## Namen
 
-- Folders and files: `lowercase-kebab`, for example `website-relaunch`.
-- A project folder has a note of the same name: `20_projects/website-relaunch/website-relaunch.md`.
-- Meeting notes and decisions: `YYYY-MM-DD-short-title.md` in `50_notes/`, or in the project folder when they belong to one project.
-- People: `firstname-lastname.md` in `10_context/people/`.
-- Daily notes: `YYYY-MM-DD.md`, weekly reviews: `YYYY-Www.md` (ISO week), both in `60_daily/`.
-- Link related notes with `[[file-name]]`. Links go by file name, so moving a file does not break them.
+- Ordner und Dateien: Kleinbuchstaben mit Bindestrichen, zum Beispiel `website-relaunch`.
+- Ein Projektordner hat eine gleichnamige Notiz: `20_projects/website-relaunch/website-relaunch.md`.
+- Meetingnotizen und Entscheidungen: `JJJJ-MM-TT-kurzer-titel.md` in `50_notes/`, oder im Projektordner, wenn sie zu einem Projekt gehören.
+- Menschen: `vorname-nachname.md` in `10_context/people/`.
+- Tagesnotizen: `JJJJ-MM-TT.md`, Wochennotizen: `JJJJ-Www.md` (ISO-Woche), beide in `60_daily/`.
+- Verlinke zusammengehörige Notizen mit `[[dateiname]]`. Links laufen über den Dateinamen, Verschieben bricht sie also nicht.
 
-## What counts as worth keeping
+## Was festgehalten wird
 
-Keep what will still be true and useful in a month, in a conversation about something else: people and how the owner relates to them, decisions and the reason for them, project goals and status, preferences, constraints, commitments. Leave out what expires with the task at hand, small talk, and anything you inferred but the owner did not say.
+Festgehalten wird, was in einem Monat in einem Gespräch über etwas anderes noch stimmt und nützt: Menschen und die Beziehung zu ihnen, Entscheidungen und ihre Gründe, Ziele und Stand von Projekten, Vorlieben, Rahmenbedingungen, Zusagen. Weg bleibt, was mit der aktuellen Aufgabe endet, Smalltalk und alles, was du gefolgert, die Person aber nicht gesagt hat.
 
-Never store passwords, account or card numbers, or ID numbers. Ask before storing health details or other private matters about the owner or other people.
+Speichere nie Passwörter, Konto- oder Kartennummern oder Ausweisnummern. Frag, bevor du Gesundheitsdaten oder andere private Dinge über die Person oder andere Menschen festhältst.
 
-## Names the skills look for
+## Namen, nach denen die Skills suchen
 
-The skills find their way through the daily notes and rollups by these names. In a non-English OS the right-hand column is translated once at setup; change a name only here and in the files that use it.
+Die Skills finden sich in Tagesnotizen und Wochennotizen über diese Namen zurecht. In einem OS in einer anderen Sprache wird die rechte Spalte beim Setup einmal übersetzt; ändere einen Namen nur hier und in den Dateien, die ihn verwenden.
 
-| Default (English) | Name in this OS |
+| Standardname | Name in diesem OS |
 |---|---|
-| Open loops | Open loops |
-| Open since | Open since |
-| Item | Item |
-| What closes it | What closes it |
-| Owner | Owner |
-| What happened | What happened |
-| Closed today | Closed today |
-| Candidates | Candidates |
-| Status: complete | Status: complete |
-| Status: decisions pending | Status: decisions pending |
+| Offene Punkte | Offene Punkte |
+| Offen seit | Offen seit |
+| Punkt | Punkt |
+| Was ihn schließt | Was ihn schließt |
+| Verantwortlich | Verantwortlich |
+| Was passiert ist | Was passiert ist |
+| Heute erledigt | Heute erledigt |
+| Kandidaten | Kandidaten |
+| Status: vollständig | Status: vollständig |
+| Status: Entscheidungen offen | Status: Entscheidungen offen |
 
-## The daily note
+## Die Tagesnotiz
 
-The newest daily note is the current state of everything open. Shape:
+Die neueste Tagesnotiz ist der aktuelle Stand von allem, was offen ist. Aufbau:
 
 ```markdown
-# YYYY-MM-DD
+# JJJJ-MM-TT
 
-## Open loops
+## Offene Punkte
 
-| Open since | Item | What closes it | Owner |
+| Offen seit | Punkt | Was ihn schließt | Verantwortlich |
 |---|---|---|---|
 
-## What happened
+## Was passiert ist
 
-What actually happened today and what came out of it.
+Was heute tatsächlich passiert ist und was dabei herauskam.
 
-## Closed today
+## Heute erledigt
 
-Items that left the Open loops table, with one line on how they closed.
+Punkte, die die Tabelle verlassen haben, mit einer Zeile dazu, wie sie abgeschlossen wurden.
 ```
 
-Three rules:
+Drei Regeln:
 
-1. **Age never resets.** When a new daily note is created, every unresolved row is copied from the previous one with its original open-since date. The age is the pressure.
-2. **Every row names what closes it.** "Offer sent to Miller" closes. "Follow up with Miller" does not. If nobody can say what closes it, or the next move belongs to someone else, it does not go in the table.
-3. **Only the weekly review removes rows that are not done.** Other skills may add rows and move finished rows to Closed today. No skill deletes a line the owner wrote by hand. A row is never in Closed today and in the table at the same time.
+1. **Das Alter bleibt.** Wird eine neue Tagesnotiz angelegt, wird jede offene Zeile aus der vorigen mit ihrem ursprünglichen Datum unter "Offen seit" übernommen. Das Alter erzeugt den Druck.
+2. **Jede Zeile nennt, was sie schließt.** "Angebot an Müller verschickt" schließt. "Bei Müller nachhaken" schließt nicht. Kann niemand sagen, was den Punkt schließt, oder liegt der nächste Schritt bei jemand anderem, kommt er nicht in die Tabelle.
+3. **Nur das Wochenreview entfernt Zeilen, die nicht erledigt sind.** Andere Skills dürfen Zeilen hinzufügen und erledigte unter "Heute erledigt" verschieben. Kein Skill löscht eine Zeile, die die Person von Hand geschrieben hat. Eine Zeile steht nie gleichzeitig unter "Heute erledigt" und in der Tabelle.
 
-## Tensions
+## Widersprüche (Tensions)
 
-When new input contradicts the OS, add an entry to `00_system/tensions.md` in the format given there and leave the existing text untouched. The owner decides which is true; then the curated file is updated and the entry moves to Resolved.
+Widerspricht eine neue Information dem OS, trag sie in `00_system/tensions.md` im dort beschriebenen Format ein und lass den bestehenden Text unverändert. Die Person entscheidet, was gilt; danach wird die betroffene Datei angepasst und der Eintrag unter "Gelöst" verschoben.
 
 ## Log
 
-Every session that changes files appends one line to `00_system/log.md`, newest at the bottom:
+Jede Session, die Dateien ändert, schreibt eine Zeile in `00_system/log.md`, die neueste unten:
 
-`YYYY-MM-DD HH:MM | who or which skill | read: <files> | wrote: <files> | flagged: <tensions or none>`
+`JJJJ-MM-TT HH:MM | wer oder welcher Skill | read: <Dateien> | wrote: <Dateien> | flagged: <Tensions oder none>`
 
-The log records what ran and what it touched. Findings and open items belong in the daily note, not in the log.
+Das Log hält fest, was lief und was es angefasst hat. Befunde und offene Punkte gehören in die Tagesnotiz, nicht ins Log.

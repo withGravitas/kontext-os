@@ -1,7 +1,7 @@
 {
   "name": "shared-context-plugin",
-  "version": "0.5.1",
-  "description": "One context OS of plain Markdown files that Claude, ChatGPT and other AI assistants all read and maintain. Four skills: os-setup, capture, close-the-day, weekly-review.",
+  "version": "0.6.0",
+  "description": "Ein gemeinsames Kontext-OS aus Markdown-Dateien, das Claude, ChatGPT und andere KI-Assistenten lesen und pflegen. Vier Skills: os-setup, capture, close-the-day, weekly-review.",
   "author": {
     "name": "Gravitas GmbH",
     "email": "mario.ottmann@withgravitas.de",
@@ -10,5 +10,12 @@
   "homepage": "https://github.com/withGravitas/shared-context-plugin",
   "repository": "https://github.com/withGravitas/shared-context-plugin",
   "license": "MIT",
-  "keywords": ["second-brain", "context", "memory", "markdown", "agents-md", "rituals"]
+  "keywords": [
+    "second-brain",
+    "context",
+    "memory",
+    "markdown",
+    "agents-md",
+    "rituals"
+  ]
 }

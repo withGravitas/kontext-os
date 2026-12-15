@@ -1,17 +1,17 @@
 # Tensions
 
-Open contradictions between new input and what the OS already says. Assistants record them here and never resolve them by overwriting. The owner decides what is true; then the curated file is updated and the entry moves to Resolved with the decision.
+Offene Widersprüche zwischen neuen Informationen und dem, was schon im OS steht. Assistenten tragen sie hier ein und lösen sie nie durch Überschreiben auf. Die Person entscheidet, was gilt; danach wird die betroffene Datei angepasst und der Eintrag mit der Entscheidung unter "Gelöst" verschoben.
 
-Format per entry:
+Format pro Eintrag:
 
 ```
-## YYYY-MM-DD short title
-- Existing: <statement> (file: <path>)
-- New input: <conflicting statement> (source: <where it came from>)
-- Conflict: <one line>
-- Status: open
+## JJJJ-MM-TT kurzer Titel
+- Bisher: <Aussage> (Datei: <Pfad>)
+- Neu: <widersprechende Aussage> (Quelle: <woher>)
+- Widerspruch: <eine Zeile>
+- Status: offen
 ```
 
-## Open
+## Offen
 
-## Resolved
+## Gelöst

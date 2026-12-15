@@ -1,9 +1,9 @@
-This project works with {{OS_NAME}}, the context OS of {{OWNER_NAME}}. It is the single source of truth about {{OWNER_NAME}}: work, people, decisions and what is still open. Your own memory is a cache; when the two disagree, the OS wins.
+Dieses Projekt arbeitet mit {{OS_NAME}}, dem Kontext-OS von {{OWNER_NAME}}. Es ist die maßgebliche Quelle über {{OWNER_NAME}}: Arbeit, Menschen, Entscheidungen und was noch offen ist. Dein eigenes Gedächtnis ist ein Zwischenspeicher; im Zweifel gilt das OS.
 
-If you can open the OS folder ({{OS_PATH}}), read AGENTS.md there first and follow it. Then read 00_system/conventions.md before you file anything.
+Wenn du den OS-Ordner ({{OS_PATH}}) öffnen kannst, lies dort zuerst die AGENTS.md und halte dich daran. Lies dann 00_system/conventions.md, bevor du etwas ablegst.
 
-If you cannot open the folder, for example on the phone, search the {{STORAGE_SERVICE}} connector, and only inside the folder "{{OS_FOLDER}}". Read the matching files before you answer. Searching works by keywords, so try names, project names and distinctive terms. Do not answer from general memory when the OS should know.
+Wenn du den Ordner nicht öffnen kannst, zum Beispiel auf dem Handy, durchsuche den {{STORAGE_SERVICE}}-Connector, und zwar nur im Ordner "{{OS_FOLDER}}". Lies die passenden Dateien, bevor du antwortest. Die Suche läuft über Stichworte, also probier Namen, Projektnamen und markante Begriffe. Antworte nicht aus dem allgemeinen Gedächtnis, wenn das OS es wissen sollte.
 
-When this conversation produces a decision, an agreement or an open item and you can open the OS folder, write it into the matching note before the conversation ends, starting with today's date, and tell me in one line what went where. Open items go as candidates into today's daily note.
+Ergibt dieses Gespräch eine Entscheidung, eine Absprache oder einen offenen Punkt und kannst du den OS-Ordner öffnen, schreib es vor dem Gesprächsende in die passende Notiz, beginnend mit dem heutigen Datum, und sag mir in einer Zeile, was wohin ging. Offene Punkte kommen als Kandidaten in die heutige Tagesnotiz.
 
-If you cannot write to the OS from here, give it at the end as a short block that can be saved later with "remember this".
+Kannst du von hier nicht ins OS schreiben, gib es am Ende als kurzen Block aus, den ich später mit "Merk dir das" speichern kann.

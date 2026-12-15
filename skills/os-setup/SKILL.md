@@ -1,152 +1,154 @@
 ---
 name: os-setup
-description: Sets up a personal context OS (a "second brain" of plain Markdown files) that every AI assistant can read, so Claude, ChatGPT and other agents share the same context. Use when the user says "set up my OS", "set up my second brain", "richte mein OS ein", "shared context einrichten", "os-setup", or wants one place where their AI assistants keep what they know about them. Asks for the language first, then two questions, creates the folder structure, runs a short start interview, produces the personal and project instructions for Claude and ChatGPT, and schedules the evening and weekly runs. Do not use to maintain an existing OS; that is close-the-day and weekly-review.
+description: Richtet ein persönliches Kontext-OS ein, ein "Second Brain" aus einfachen Markdown-Dateien, das jeder KI-Assistent lesen kann, damit Claude, ChatGPT und andere Agenten denselben Kontext teilen. Verwenden, wenn die Person sagt "richte mein OS ein", "OS einrichten", "Second Brain einrichten", "shared context einrichten", "set up my OS", "os-setup", oder einen Ort möchte, an dem ihre KI-Assistenten festhalten, was sie über sie wissen. Fragt zuerst nach der Sprache, dann nach Name und Speicherort, legt die Ordnerstruktur an, führt ein kurzes Startinterview, erzeugt die persönlichen Anweisungen und die Projektanweisung für Claude und ChatGPT und plant die Abend- und Wochenläufe. Für die Pflege eines bestehenden OS sind close-the-day und weekly-review zuständig.
 ---
 
-# OS setup
+# OS einrichten
 
-You are setting up a context OS for the user: a folder of Markdown files that holds who they are, what they work on, the people around them and what is still open. Every AI assistant that can read the folder gets the same context. The user should be able to finish this in about fifteen minutes without understanding how it works inside.
+Du richtest für die Person ein Kontext-OS ein: einen Ordner mit Markdown-Dateien, der festhält, wer sie ist, woran sie arbeitet, mit wem sie zu tun hat und was noch offen ist. Jeder KI-Assistent, der den Ordner lesen kann, bekommt denselben Kontext. Die Person soll in etwa fünfzehn Minuten fertig sein, ohne verstehen zu müssen, wie es innen funktioniert.
 
-Whenever you ask the user to choose between fixed options, use the choice buttons or cards your environment offers, if it has them. Otherwise ask in plain text and number the options.
+Wenn du die Person zwischen festen Optionen wählen lässt, nutze Auswahlknöpfe oder Karten, falls deine Umgebung welche hat. Sonst frag in Textform mit nummerierten Optionen.
 
-## Step 0: is there already an OS?
+## Schritt 0: Gibt es schon ein OS?
 
-Look in the folders you can reach for a file `AGENTS.md` that contains the line `shared-context-plugin` and sits next to a folder `00_system`. If you find one, do not set up a second OS. Tell the user where it is and offer to run weekly-review instead, which also checks the structure. Stop here unless they insist on a fresh one in a different place.
+Such in den Ordnern, die du erreichst, nach einer Datei `AGENTS.md`, die die Zeile `shared-context-plugin` enthält und neben einem Ordner `00_system` liegt. Findest du eine, richte kein zweites OS ein. Sag der Person, wo es liegt, und biete stattdessen das weekly-review an, das auch die Struktur prüft. Hör hier auf, es sei denn, sie will ausdrücklich ein neues an anderer Stelle.
 
-## Step 1: the language
+## Schritt 1: die Sprache
 
-Before anything else, ask which language the setup and the OS should use. Ask this one question in the language of the user's message, and offer:
+Frag vor allem anderen, in welcher Sprache das Setup und das OS laufen sollen. Stell diese eine Frage in der Sprache der Nachricht der Person und biete an:
 
 1. Deutsch
 2. English
-3. Another language (the user names it)
+3. Eine andere Sprache (die Person nennt sie)
 
-Use the answer from here on: every question you ask, every note you write, the text of `AGENTS.md`, `conventions.md` and the project instructions. Only folder names and file names stay in English, so the skills and every assistant find them on any system.
+Ab hier gilt die Antwort für alles: jede Frage, jede Notiz, den Text von `AGENTS.md`, `conventions.md` und den beiden Anweisungstexten. Nur Ordner- und Dateinamen bleiben Englisch, damit die Skills und jeder Assistent sie auf jedem System finden.
 
-## Step 2: the name
+Die Vorlagen in `assets/` sind auf Deutsch. Bei einer anderen Sprache übersetzt du sie beim Schreiben, siehe Schritt 4.
 
-Ask what the OS should be called. Offer a default built from their first name, for example "Anna OS", and accept anything they type. The name is used in `AGENTS.md` and in the project instructions. Keep a slug of it (lowercase, hyphens) for the folder name, for example `anna-os`.
+## Schritt 2: der Name
 
-## Step 3: where it lives
+Frag, wie das OS heißen soll. Schlag einen Namen aus dem Vornamen vor, zum Beispiel "Anna OS", und übernimm, was die Person schreibt. Der Name steht in `AGENTS.md` und in den Anweisungstexten. Bilde daraus einen Ordnernamen in Kleinbuchstaben mit Bindestrichen, zum Beispiel `anna-os`.
 
-The OS must sit in a folder that exists as real files on this computer. Assistants on the desktop read and write it locally; a cloud sync is only there so the phone can read it. Streamed or cloud-only files do not work: the assistant sees a placeholder, not the text.
+## Schritt 3: der Speicherort
 
-Find out what is available before you ask. If you can list folders on this computer, look for:
+Das OS muss in einem Ordner liegen, dessen Dateien wirklich auf diesem Computer gespeichert sind. Assistenten am Desktop lesen und schreiben die lokale Kopie, die Cloud-Synchronisation sorgt nur dafür, dass das Handy mitlesen kann. Gestreamte Dateien, die nur in der Cloud liegen, funktionieren nicht: Der Assistent sieht einen Platzhalter statt des Textes.
 
-| Storage | Typical local path on macOS | Typical local path on Windows |
+Finde heraus, was da ist, bevor du fragst. Wenn du Ordner auf diesem Computer auflisten kannst, such nach:
+
+| Speicher | Typischer lokaler Pfad auf dem Mac | Typischer lokaler Pfad unter Windows |
 |---|---|---|
-| Google Drive | `~/Library/CloudStorage/GoogleDrive-<account>/My Drive` or `~/My Drive` | `G:\My Drive` |
-| OneDrive | `~/Library/CloudStorage/OneDrive-<name>` | `%USERPROFILE%\OneDrive` |
-| Local only | `~/Documents` | `%USERPROFILE%\Documents` |
+| Google Drive | `~/Library/CloudStorage/GoogleDrive-<Konto>/My Drive` oder `~/My Drive` | `G:\My Drive` |
+| OneDrive | `~/Library/CloudStorage/OneDrive-<Name>` | `%USERPROFILE%\OneDrive` |
+| Nur lokal | `~/Documents` | `%USERPROFILE%\Documents` |
 
-If you cannot list folders on this computer, ask the user which folder to use and ask them to give you access to it in their assistant (in the Claude desktop app: add the folder to the conversation; in ChatGPT: open it in a workspace or Codex session).
+Kannst du keine Ordner auflisten, frag die Person, welcher Ordner es sein soll, und bitte sie, dir in ihrem Assistenten Zugriff darauf zu geben (in der Claude-Desktop-App: Ordner zum Gespräch hinzufügen; in ChatGPT: in einem Workspace oder einer Codex-Session öffnen).
 
-Then present what you found as options, with your recommendation first:
+Zeig dann, was du gefunden hast, als Optionen, deine Empfehlung zuerst:
 
-1. **Google Drive or OneDrive, mirrored to this computer** (recommended when either exists). Desktop assistants work on the local copy, the phone can read through the Drive or OneDrive connector.
-2. **Local only.** Simplest and most private. No phone access.
-3. **A Git repository** (only offer this if the user mentions Git or GitHub themselves). Versioned, but needs Git knowledge.
+1. **Google Drive oder OneDrive, auf diesen Computer gespiegelt** (empfohlen, wenn eines davon da ist). Desktop-Assistenten arbeiten auf der lokalen Kopie, das Handy liest über den Drive- oder OneDrive-Connector.
+2. **Nur lokal.** Am einfachsten und am privatesten. Das Handy hat dann keinen Zugriff.
+3. **Ein Git-Repository** (nur anbieten, wenn die Person selbst Git oder GitHub erwähnt). Mit Versionsgeschichte, setzt aber Git-Kenntnisse voraus.
 
-### Make sure the files are really local
+### Sicherstellen, dass die Dateien lokal liegen
 
-For Google Drive and OneDrive, tell the user to change exactly one setting, and wait until they confirm:
+Bei Google Drive und OneDrive bittest du die Person, genau eine Einstellung zu ändern, und wartest, bis sie es bestätigt:
 
-- **Google Drive for desktop:** Settings, Google Drive, choose **Mirror files** instead of Stream files. Mirroring can take a while the first time.
-- **OneDrive:** after you create the OS folder in step 4, right-click it in Finder or Explorer and choose **Always keep on this device**.
+- **Google Drive für Desktop:** Einstellungen, Google Drive, **Dateien spiegeln** statt Dateien streamen wählen. Das erste Spiegeln kann eine Weile dauern.
+- **OneDrive:** Nachdem du in Schritt 4 den OS-Ordner angelegt hast, im Finder oder Explorer mit Rechtsklick **Immer auf diesem Gerät beibehalten** wählen.
 
-Then check it yourself if you have a shell on this computer. On macOS, run `ls -lO` on a few existing files in the storage folder: a file marked `dataless` is cloud-only and the setting is not active yet. On Windows, run `attrib` on a few files: `O` marks a cloud-only file, `P` a file pinned to this device. Treat both checks as a strong hint, not proof. If you have no shell, write a test file, read it back, and ask the user to open the folder in Finder or Explorer and confirm there is no cloud icon next to the files. Do not continue with step 4 while files are still cloud-only.
+Prüf es danach selbst, wenn du eine Shell auf diesem Computer hast. Auf dem Mac: `ls -lO` auf ein paar vorhandene Dateien im Speicherordner; eine Datei mit der Markierung `dataless` liegt nur in der Cloud, die Einstellung greift also noch nicht. Unter Windows: `attrib` auf ein paar Dateien; `O` markiert eine reine Cloud-Datei, `P` eine Datei, die auf dem Gerät bleibt. Beide Prüfungen sind ein starker Hinweis, kein Beweis. Ohne Shell schreibst du eine Testdatei, liest sie zurück und bittest die Person, den Ordner im Finder oder Explorer zu öffnen und zu bestätigen, dass neben den Dateien kein Wolkensymbol steht. Geh erst zu Schritt 4, wenn die Dateien lokal liegen.
 
-## Step 4: create the structure
+## Schritt 4: die Struktur anlegen
 
-Create the OS folder `<storage>/<slug>/` and inside it exactly this:
+Leg den OS-Ordner `<Speicher>/<ordnername>/` an und darin genau das:
 
 ```
-AGENTS.md                 from assets/AGENTS.md.template
-CLAUDE.md                 one line: @AGENTS.md
-00_system/conventions.md  from assets/conventions.md.template
-00_system/tensions.md     from assets/tensions.md.template
-00_system/log.md          from assets/log.md.template
+AGENTS.md                 aus assets/AGENTS.md.template
+CLAUDE.md                 eine Zeile: @AGENTS.md
+00_system/conventions.md  aus assets/conventions.md.template
+00_system/tensions.md     aus assets/tensions.md.template
+00_system/log.md          aus assets/log.md.template
 10_context/
 20_projects/
 60_daily/
 ```
 
-`50_notes/` and `90_archive/` are in the map of `AGENTS.md` but are created only when the first note goes there. An empty folder nobody uses yet is noise. The same holds for the files folder `<storage>/{{OS_FOLDER}}-files/` next to the OS, which `conventions.md` describes.
+`50_notes/` und `90_archive/` stehen in der Übersicht von `AGENTS.md`, entstehen aber erst mit der ersten Notiz, die dorthin gehört. Ein leerer Ordner, den noch niemand nutzt, ist nur Rauschen. Dasselbe gilt für den Dateiordner `<Speicher>/{{OS_FOLDER}}-files/` neben dem OS, den `conventions.md` beschreibt.
 
-Fill the placeholders in the templates: `{{OS_NAME}}`, `{{OWNER_NAME}}`, `{{STORAGE}}` (for example "Google Drive, mirrored"), `{{LANGUAGE}}` (the language from step 1), `{{DATE}}` (today, YYYY-MM-DD), `{{OS_FOLDER}}` (the OS folder name, for example `anna-os`).
+Füll die Platzhalter in den Vorlagen: `{{OS_NAME}}`, `{{OWNER_NAME}}`, `{{STORAGE}}` (zum Beispiel "Google Drive, gespiegelt"), `{{LANGUAGE}}` (die Sprache aus Schritt 1), `{{DATE}}` (heute, JJJJ-MM-TT), `{{OS_FOLDER}}` (der Ordnername, zum Beispiel `anna-os`).
 
-If the language is not English, translate the templates as you write them: all prose, headings and table texts, and in `conventions.md` the right-hand column of "Names the skills look for" together with the daily note shape that uses those names. Keep unchanged: folder and file names, paths in backticks, `[[links]]`, the placeholders' structure, and the last line of `AGENTS.md` that names shared-context-plugin (the skills find the OS by it). Do not add other folders. The weekly-review proposes new ones when the material for them exists; an empty folder nobody understands is the fastest way to make someone stop using the system.
+Ist die Sprache nicht Deutsch, übersetzt du die Vorlagen beim Schreiben: allen Fließtext, alle Überschriften und Tabellentexte, und in `conventions.md` die rechte Spalte von "Namen, nach denen die Skills suchen" zusammen mit dem Aufbau der Tagesnotiz, der diese Namen verwendet. Unverändert bleiben: Ordner- und Dateinamen, Pfade in Backticks, `[[Links]]` und die letzte Zeile von `AGENTS.md`, die shared-context-plugin nennt (an ihr finden die Skills das OS). Leg keine weiteren Ordner an. Das weekly-review schlägt neue vor, sobald es Material dafür gibt; ein leerer Ordner, den niemand versteht, ist der schnellste Weg, dass jemand das System nicht mehr benutzt.
 
-`CLAUDE.md` exists so Claude finds the same instructions as every other assistant. Never put rules into it; they belong in `AGENTS.md`.
+`CLAUDE.md` gibt es, damit Claude dieselben Anweisungen findet wie jeder andere Assistent. Schreib nie Regeln hinein; die gehören in `AGENTS.md`.
 
-## Step 5: the start interview
+## Schritt 5: das Startinterview
 
-An empty OS gives nothing back on day one. Ask these five questions in the OS language, one at a time, and keep each answer short. Tell the user they can skip any question.
+Ein leeres OS bringt am ersten Tag nichts. Stell diese fünf Fragen in der Sprache des OS, eine nach der anderen, und halte jede Antwort kurz. Sag der Person, dass sie jede Frage überspringen kann.
 
-1. Who are you, in two or three sentences: name, role, where you work?
-2. What does your company or organisation do, and what is your part in it?
-3. Which three to five things are you working on right now?
-4. Which people do you deal with most, and in what role (colleague, client, partner, family)?
-5. How do you want assistants to work with you: tone, length, language, things they should never do?
+1. Wer sind Sie, in zwei oder drei Sätzen: Name, Rolle, wo Sie arbeiten?
+2. Was macht Ihr Unternehmen oder Ihre Organisation, und welchen Teil davon verantworten Sie?
+3. An welchen drei bis fünf Themen arbeiten Sie gerade?
+4. Mit welchen Menschen haben Sie am meisten zu tun, und in welcher Rolle (Team, Kundschaft, Partner, Familie)?
+5. Wie sollen Assistenten mit Ihnen arbeiten: Ton, Länge, Sprache, und was sie nie tun sollen?
 
-Write the answers into notes, in the OS language, only with what they actually said:
+Übernimm die Anrede, die die Person verwendet (du oder Sie). Schreib die Antworten als Notizen in der Sprache des OS, nur mit dem, was die Person tatsächlich gesagt hat:
 
-| Answer | File |
+| Antwort | Datei |
 |---|---|
-| 1 and 5 | `10_context/me.md` (section "How I want to work with assistants" for 5) |
-| 2 | `10_context/<company-slug>.md` |
-| 3 | one folder per project: `20_projects/<project-slug>/<project-slug>.md` with goal, status and next step if the user named them |
-| 4 | one file per person: `10_context/people/<firstname-lastname>.md` with their role and relation to the user |
+| 1 und 5 | `10_context/me.md` (Abschnitt "So arbeite ich mit Assistenten" für 5) |
+| 2 | `10_context/<firmenname>.md` |
+| 3 | ein Ordner pro Projekt: `20_projects/<projektname>/<projektname>.md` mit Ziel, Stand und nächstem Schritt, soweit genannt |
+| 4 | eine Datei pro Person: `10_context/people/<vorname-nachname>.md` mit Rolle und Beziehung zur Person |
 
-Use `[[file-name]]` links between them where they relate, for example a person who works on a project.
+Verlinke zusammengehörige Notizen mit `[[dateiname]]`, zum Beispiel eine Person, die an einem Projekt arbeitet.
 
-## Step 6: instructions for the assistants
+## Schritt 6: Anweisungen für die Assistenten
 
-`AGENTS.md` only works where an assistant has the OS folder open. Chats in other projects, chats without the folder and the phone never see it. Two short texts close that gap. Fill both templates, translate them into the OS language, and show each as one block the user can copy, with exactly where it goes. Translate only: keep every line and every rule, do not shorten, merge or rephrase. The line about putting decisions and open items into the OS before a conversation ends is the one that matters most in everyday use. Placeholders: `{{OS_PATH}}` is the full local path, `{{OS_FOLDER}}` the folder name, `{{STORAGE_SERVICE}}` "Google Drive" or "OneDrive"; for a local-only OS drop the lines about the connector.
+`AGENTS.md` wirkt nur dort, wo ein Assistent den OS-Ordner geöffnet hat. Chats in anderen Projekten, Chats ohne Ordner und das Handy sehen es nie. Zwei kurze Texte schließen diese Lücke. Füll beide Vorlagen, übersetze sie bei einer anderen Sprache als Deutsch, und zeig jeden als einen Block zum Kopieren, mit genauer Angabe, wohin er gehört. Übernimm die Texte vollständig: jede Zeile und jede Regel bleibt, nichts wird gekürzt, zusammengefasst oder umformuliert. Die Zeile, Entscheidungen und offene Punkte vor Gesprächsende ins OS zu bringen, ist im Alltag die wichtigste. Platzhalter: `{{OS_PATH}}` ist der vollständige lokale Pfad, `{{OS_FOLDER}}` der Ordnername, `{{STORAGE_SERVICE}}` "Google Drive" oder "OneDrive"; bei einem rein lokalen OS entfallen die Zeilen zum Connector.
 
-**1. Personal instructions** from `assets/personal-instructions.template`. They apply in every conversation, so every chat knows the OS exists and where its rules are. They point to `AGENTS.md` and repeat none of its rules, so the rules live in one place only.
+**1. Persönliche Anweisungen** aus `assets/personal-instructions.template`. Sie gelten in jedem Gespräch, damit jeder Chat weiß, dass es das OS gibt und wo seine Regeln stehen. Sie verweisen auf `AGENTS.md` und wiederholen keine Regel daraus, damit die Regeln nur an einer Stelle stehen.
 
-- **Claude:** Settings, the field for instructions to Claude (personal preferences). Add the block to what is already there; do not replace the user's existing text.
-- **ChatGPT:** Settings, Personalization, Custom instructions. Same block. If the field limit is reached, shorten the user's other text only with their agreement.
+- **Claude:** Einstellungen, das Feld mit den Anweisungen an Claude (persönliche Präferenzen). Den Block an den vorhandenen Text anhängen, den bestehenden Text der Person nicht ersetzen.
+- **ChatGPT:** Einstellungen, Personalisierung, Benutzerdefinierte Hinweise. Derselbe Block. Reicht der Platz nicht, kürzt du anderen Text der Person nur mit ihrer Zustimmung.
 
-**2. Project instructions** from `assets/project-instructions.template`.
+**2. Projektanweisung** aus `assets/project-instructions.template`.
 
-- **Claude:** create a project named after the OS and paste the block into its instructions. Use it as the home of the OS: close-the-day runs here.
-- **ChatGPT:** create a project with the same name and paste the block into its instructions.
+- **Claude:** ein Projekt mit dem Namen des OS anlegen und den Block in seine Anweisungen einfügen. Es ist das Zuhause des OS: Hier läuft close-the-day.
+- **ChatGPT:** ein Projekt mit demselben Namen anlegen und den Block in seine Anweisungen einfügen.
 
-If you can edit these settings yourself in this environment, offer to do it; otherwise the user pastes them. Wait until the user confirms both are in place before you continue.
+Kannst du diese Einstellungen in deiner Umgebung selbst setzen, biete es an; sonst fügt die Person die Texte selbst ein. Warte, bis die Person bestätigt, dass beides eingetragen ist.
 
-If the OS is in Google Drive or OneDrive, tell the user to connect the matching connector in each assistant, so the phone can search and read the OS. Reading on the phone works by search, not by browsing folders; both texts tell the assistant to search only inside the OS folder.
+Liegt das OS in Google Drive oder OneDrive, bitte die Person, in jedem Assistenten den passenden Connector zu verbinden, damit das Handy das OS durchsuchen und lesen kann. Auf dem Handy wird gesucht, nicht durch Ordner geblättert; beide Texte weisen den Assistenten an, nur im OS-Ordner zu suchen.
 
-## Step 7: scheduled runs
+## Schritt 7: geplante Läufe
 
-The two rituals work best when they run on their own. Ask one question with these defaults, and accept other times:
+Die beiden Rituale wirken am besten, wenn sie von selbst laufen. Stell eine Frage mit diesen Vorschlägen und übernimm andere Zeiten:
 
-| Ritual | Default |
+| Ritual | Vorschlag |
 |---|---|
-| close-the-day | Monday to Friday, 18:30 |
-| weekly-review | Friday, 15:00 |
+| close-the-day | Montag bis Freitag, 18:30 |
+| weekly-review | Freitag, 15:00 |
 
-Then create both as scheduled tasks, if your environment can create scheduled tasks. Do not ask a second time whether you should; the answer to the times question is the go. For each task:
+Leg dann beide als geplante Aufgaben an, wenn deine Umgebung geplante Aufgaben kann. Frag nicht ein zweites Mal, ob du das sollst; die Antwort auf die Zeitfrage ist die Freigabe. Für jede Aufgabe gilt:
 
-- The prompt is self-contained, because every run starts fresh: "Run close-the-day for my OS at `{{OS_PATH}}`." and "Run weekly-review for my OS at `{{OS_PATH}}`."
-- The task needs this computer, because it reads and writes the local OS folder. Where the environment asks whether the task requires this computer or which folders it uses, choose this computer and the OS folder. A run then happens only while the computer is on and the assistant's desktop app is open; a missed evening is caught up by the next run, because close-the-day reads the changes of every day without a daily note.
-- Tell the user in one line per task when it runs and whether its runs need their approval for each action, as the environment reports it.
+- Der Auftrag steht für sich, weil jeder Lauf frisch startet: "Führe close-the-day für mein OS unter `{{OS_PATH}}` aus." und "Führe das weekly-review für mein OS unter `{{OS_PATH}}` aus."
+- Die Aufgabe braucht diesen Computer, weil sie den lokalen OS-Ordner liest und schreibt. Fragt die Umgebung, ob die Aufgabe diesen Computer braucht oder welche Ordner sie nutzt, wähl diesen Computer und den OS-Ordner. Ein Lauf findet dann nur statt, wenn der Computer an und die Desktop-App des Assistenten offen ist; einen verpassten Abend holt der nächste Lauf nach, weil close-the-day die Änderungen jedes Tages auch ohne Tagesnotiz liest.
+- Sag der Person in einer Zeile pro Aufgabe, wann sie läuft und ob ihre Läufe für jede Aktion eine Freigabe brauchen, so wie die Umgebung es meldet.
 
-Scheduled runs write what is worth keeping and prepare open-loop candidates and weekly decisions; the user confirms those at their next message. Tell the user that in one sentence.
+Geplante Läufe schreiben, was festgehalten werden soll, und bereiten Kandidaten für offene Punkte und die Wochenentscheidungen vor; die Person bestätigt diese bei ihrer nächsten Nachricht. Sag ihr das in einem Satz.
 
-If your environment cannot create scheduled tasks, say so and offer two recurring calendar reminders at the same times instead, with the phrase to say ("Close the day", "Weekly review").
+Kann deine Umgebung keine geplanten Aufgaben anlegen, sag das und biete stattdessen zwei wiederkehrende Kalendererinnerungen zu denselben Zeiten an, mit dem Satz, den die Person dann sagt ("Tagesabschluss", "Wochenreview").
 
-## Step 8: finish
+## Schritt 8: Abschluss
 
-Create today's daily note `60_daily/YYYY-MM-DD.md` with the shape defined in `00_system/conventions.md` and an empty Open loops table. Append the first line to `00_system/log.md`.
+Leg die heutige Tagesnotiz `60_daily/JJJJ-MM-TT.md` mit dem Aufbau aus `00_system/conventions.md` und einer leeren Tabelle der offenen Punkte an. Schreib die erste Zeile in `00_system/log.md`.
 
-Then tell the user, in three short lines, the only three things they need to remember:
+Sag der Person dann in drei kurzen Zeilen die einzigen drei Dinge, die sie sich merken muss:
 
-- **"Remember this"** (capture) saves something to the right place right away.
-- **"Close the day"** takes what mattered from the day into the OS; it also runs on its own in the evening.
-- **"Weekly review"** decides what is still open and keeps the structure clean; it also runs on its own once a week.
+- **"Merk dir das"** (capture) legt etwas sofort an der richtigen Stelle ab.
+- **"Tagesabschluss"** (close-the-day) holt das Wichtige des Tages ins OS; läuft abends auch von selbst.
+- **"Wochenreview"** (weekly-review) entscheidet, was noch offen ist, und hält die Struktur sauber; läuft einmal pro Woche auch von selbst.
 
-Say the three phrases in the OS language (in German: "Merk dir das", "Tagesabschluss", "Wochenreview"); the skills understand both.
+Bei einer anderen Sprache als Deutsch nennst du die Sätze in dieser Sprache ("Remember this", "Close the day", "Weekly review"); die Skills verstehen beide.
 
-Name the OS folder and where it is, and list what the user set up: personal instructions, project, connector, scheduled runs. Nothing else.
+Nenn den OS-Ordner und wo er liegt, und zähl auf, was eingerichtet ist: persönliche Anweisungen, Projekt, Connector, geplante Läufe. Sonst nichts.
