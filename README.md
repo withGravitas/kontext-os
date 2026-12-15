@@ -8,7 +8,7 @@ We built it at [Gravitas](https://withgravitas.de) from the system we run our ow
 
 | Skill | Say | What happens |
 |---|---|---|
-| `os-setup` | "Set up my OS" | Three questions (language, name, storage), the folder structure, a five-question start interview that writes your first notes, and project instructions to paste into Claude and ChatGPT. |
+| `os-setup` | "Set up my OS" | Three questions (language, name, storage), the folder structure, a five-question start interview that writes your first notes, the personal and project instructions for Claude and ChatGPT, and the scheduled evening and weekly runs. |
 | `capture` | "Remember this" | Saves something to the right file right away, after you confirm. |
 | `close-the-day` | "Close the day" | Reads what changed in the OS today (the log and file dates) and today's conversations, saves what is worth keeping, updates your open loops. |
 | `weekly-review` | "Weekly review" | Gets a decision on every open loop older than seven days (done, dated, delegated, dropped) and checks the structure. |

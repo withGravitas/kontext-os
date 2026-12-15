@@ -34,7 +34,7 @@ Apply the same logic as capture: pick the durable parts by "What counts as worth
 
 ## 3. Update the daily note
 
-Work on today's `60_daily/YYYY-MM-DD.md`. If it does not exist, create it with the shape from `conventions.md` and copy every row of the Open loops table from the newest previous daily note, keeping the original open-since dates.
+Work on today's `60_daily/YYYY-MM-DD.md`. If the newest daily note is older than yesterday (a missed evening), cover the days in between too: read the log and changed files since that note's date in step 1, and write "What happened" for each missed day into its own daily note before today's. If it does not exist, create it with the shape from `conventions.md` and copy every row of the Open loops table from the newest previous daily note, keeping the original open-since dates.
 
 - **What happened:** a few sentences on what actually happened today and what came out of it.
 - **Closed today:** move every loop that really ended here, with one line on how. A loop is closed when the thing in "What closes it" exists, not when there was progress. Where you can check (a file, a note, a message), check before you move it.

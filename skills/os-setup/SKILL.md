@@ -1,6 +1,6 @@
 ---
 name: os-setup
-description: Sets up a personal context OS (a "second brain" of plain Markdown files) that every AI assistant can read, so Claude, ChatGPT and other agents share the same context. Use when the user says "set up my OS", "set up my second brain", "richte mein OS ein", "shared context einrichten", "os-setup", or wants one place where their AI assistants keep what they know about them. Asks for the language first, then two questions, creates the folder structure, runs a short start interview and produces project instructions for Claude and ChatGPT. Do not use to maintain an existing OS; that is close-the-day and weekly-review.
+description: Sets up a personal context OS (a "second brain" of plain Markdown files) that every AI assistant can read, so Claude, ChatGPT and other agents share the same context. Use when the user says "set up my OS", "set up my second brain", "richte mein OS ein", "shared context einrichten", "os-setup", or wants one place where their AI assistants keep what they know about them. Asks for the language first, then two questions, creates the folder structure, runs a short start interview, produces the personal and project instructions for Claude and ChatGPT, and schedules the evening and weekly runs. Do not use to maintain an existing OS; that is close-the-day and weekly-review.
 ---
 
 # OS setup
@@ -100,25 +100,53 @@ Write the answers into notes, in the OS language, only with what they actually s
 
 Use `[[file-name]]` links between them where they relate, for example a person who works on a project.
 
-## Step 6: project instructions and phone access
+## Step 6: instructions for the assistants
 
-Fill `assets/project-instructions.template` (`{{OS_PATH}}` is the full local path, `{{OS_FOLDER}}` the folder name, `{{STORAGE_SERVICE}}` "Google Drive" or "OneDrive"; for a local-only OS drop the paragraph about the connector) translate it into the OS language, and show the result to the user as one block they can copy. Tell them where it goes:
+`AGENTS.md` only works where an assistant has the OS folder open. Chats in other projects, chats without the folder and the phone never see it. Two short texts close that gap. Fill both templates, translate them into the OS language, and show each as one block the user can copy, with exactly where it goes. Placeholders: `{{OS_PATH}}` is the full local path, `{{OS_FOLDER}}` the folder name, `{{STORAGE_SERVICE}}` "Google Drive" or "OneDrive"; for a local-only OS drop the lines about the connector.
 
-- **Claude:** create a project named after the OS and paste the block into its instructions. Do all OS work in this one project: close-the-day can only see the conversations of the project it runs in.
+**1. Personal instructions** from `assets/personal-instructions.template`. They apply in every conversation, so every chat knows the OS exists and where its rules are. They point to `AGENTS.md` and repeat none of its rules, so the rules live in one place only.
+
+- **Claude:** Settings, the field for instructions to Claude (personal preferences). Add the block to what is already there; do not replace the user's existing text.
+- **ChatGPT:** Settings, Personalization, Custom instructions. Same block. If the field limit is reached, shorten the user's other text only with their agreement.
+
+**2. Project instructions** from `assets/project-instructions.template`.
+
+- **Claude:** create a project named after the OS and paste the block into its instructions. Use it as the home of the OS: close-the-day runs here.
 - **ChatGPT:** create a project with the same name and paste the block into its instructions.
 
-If the OS is in Google Drive or OneDrive, tell the user to connect the matching connector in each assistant, so the phone can search and read the OS. Reading on the phone works by search, not by browsing folders; the project instructions tell the assistant to search only inside the OS folder.
+If you can edit these settings yourself in this environment, offer to do it; otherwise the user pastes them. Wait until the user confirms both are in place before you continue.
 
-## Step 7: finish
+If the OS is in Google Drive or OneDrive, tell the user to connect the matching connector in each assistant, so the phone can search and read the OS. Reading on the phone works by search, not by browsing folders; both texts tell the assistant to search only inside the OS folder.
+
+## Step 7: scheduled runs
+
+The two rituals work best when they run on their own. Ask one question with these defaults, and accept other times:
+
+| Ritual | Default |
+|---|---|
+| close-the-day | Monday to Friday, 18:30 |
+| weekly-review | Friday, 15:00 |
+
+Then create both as scheduled tasks, if your environment can create scheduled tasks. Do not ask a second time whether you should; the answer to the times question is the go. For each task:
+
+- The prompt is self-contained, because every run starts fresh: "Run close-the-day for my OS at `{{OS_PATH}}`." and "Run weekly-review for my OS at `{{OS_PATH}}`."
+- The task needs this computer, because it reads and writes the local OS folder. Where the environment asks whether the task requires this computer or which folders it uses, choose this computer and the OS folder. A run then happens only while the computer is on and the assistant's desktop app is open; a missed evening is caught up by the next run, because close-the-day reads the changes of every day without a daily note.
+- Tell the user in one line per task when it runs and whether its runs need their approval for each action, as the environment reports it.
+
+Scheduled runs write what is worth keeping and prepare open-loop candidates and weekly decisions; the user confirms those at their next message. Tell the user that in one sentence.
+
+If your environment cannot create scheduled tasks, say so and offer two recurring calendar reminders at the same times instead, with the phrase to say ("Close the day", "Weekly review").
+
+## Step 8: finish
 
 Create today's daily note `60_daily/YYYY-MM-DD.md` with the shape defined in `00_system/conventions.md` and an empty Open loops table. Append the first line to `00_system/log.md`.
 
 Then tell the user, in three short lines, the only three things they need to remember:
 
 - **"Remember this"** (capture) saves something to the right place right away.
-- **"Close the day"** in the evening takes what mattered from the day's conversations into the OS.
-- **"Weekly review"** once a week decides what is still open and keeps the structure clean.
+- **"Close the day"** takes what mattered from the day into the OS; it also runs on its own in the evening.
+- **"Weekly review"** decides what is still open and keeps the structure clean; it also runs on its own once a week.
 
 Say the three phrases in the OS language (in German: "Merk dir das", "Tagesabschluss", "Wochenreview"); the skills understand both.
 
-Name the OS folder and where it is. Nothing else.
+Name the OS folder and where it is, and list what the user set up: personal instructions, project, connector, scheduled runs. Nothing else.
