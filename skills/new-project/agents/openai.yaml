@@ -1,0 +1,6 @@
+interface:
+  display_name: "Neues Projekt"
+  short_description: "Ein Thema im OS anlegen und die Projektanweisung dazu schreiben"
+  default_prompt: "Neues Projekt."
+policy:
+  allow_implicit_invocation: true

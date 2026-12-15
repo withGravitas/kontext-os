@@ -4,7 +4,7 @@ Für Geschäftsführende und Führungskräfte, die mit mehreren KI-Assistenten a
 
 Jeder KI-Assistent führt sein eigenes Gedächtnis. Claude kennt einen Teil Ihrer Arbeit, ChatGPT einen anderen, und jedes neue Tool beginnt bei null. Kontext-OS gibt allen denselben Kontext: einen Ordner mit einfachen Textdateien auf Ihrem Computer, den jeder Assistent zuerst liest und aktuell hält.
 
-Wir haben es bei [Gravitas](https://withgravitas.de) aus dem System gebaut, mit dem wir unser eigenes Unternehmen führen, reduziert auf vier Skills und einen Ordner.
+Wir haben es bei [Gravitas](https://withgravitas.de) aus dem System gebaut, mit dem wir unser eigenes Unternehmen führen, reduziert auf fünf Skills und einen Ordner.
 
 ## Was Sie bekommen
 
@@ -13,6 +13,7 @@ Wir haben es bei [Gravitas](https://withgravitas.de) aus dem System gebaut, mit 
 | `os-setup` | "Richte mein OS ein" | Drei Fragen (Sprache, Name, Speicherort), die Ordnerstruktur, ein Startinterview mit fünf Fragen, aus dem die ersten Notizen entstehen, die Anweisungstexte für Claude und ChatGPT und die geplanten Abend- und Wochenläufe. |
 | `capture` | "Merk dir das" | Legt etwas sofort in der richtigen Datei ab und sagt, wo. |
 | `close-the-day` | "Tagesabschluss" | Liest, was sich heute im OS geändert hat (Log und Änderungsdaten), und die Gespräche des Tages, hält das Wichtige fest und aktualisiert die offenen Punkte. |
+| `new-project` | "Neues Projekt" | Legt ein Thema im OS an und schreibt die kurze Anweisung für ein eigenes Claude- oder ChatGPT-Projekt dazu, als Zeiger ins OS. |
 | `weekly-review` | "Wochenreview" | Holt zu jedem offenen Punkt, der älter als sieben Tage ist, eine Entscheidung ein (erledigt, datiert, delegiert, fallengelassen) und prüft die Struktur. |
 
 ## So funktioniert es

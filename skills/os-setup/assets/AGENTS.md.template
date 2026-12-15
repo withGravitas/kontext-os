@@ -40,6 +40,7 @@ Leg keine neuen Ordner auf oberster Ebene an. Das Wochenreview schlägt einen vo
 |---|---|---|
 | Jederzeit | "Merk dir das" | capture: legt etwas sofort in der richtigen Datei ab |
 | Abends | "Tagesabschluss" | close-the-day: holt das Wichtige des Tages ins OS und aktualisiert die offenen Punkte |
+| Neues Thema | "Neues Projekt" | new-project: legt das Thema im OS an und schreibt die Anweisung für ein eigenes Projekt im Assistenten |
 | Wöchentlich | "Wochenreview" | weekly-review: verlangt eine Entscheidung zu jedem Punkt, der älter als sieben Tage ist, und prüft die Struktur |
 
 Erstellt mit [Kontext-OS](https://github.com/withGravitas/kontext-os) (kontext-os) von Gravitas (withgravitas.de).
