@@ -19,6 +19,8 @@ Ask the questions in this order and take the first match.
 
 Prefer adding to an existing file over creating a new one. Fewer, fuller notes beat many fragments.
 
+**Every addition to an existing note starts with the date**, as a line or list item of its own: `2026-12-15: Decided to postpone the launch to March; budget not approved yet.` New notes carry the date in their first lines. close-the-day finds the day's work by these dates, so an undated addition is easy to miss.
+
 ## Naming
 
 - Folders and files: `lowercase-kebab`, for example `website-relaunch`.
@@ -33,6 +35,23 @@ Prefer adding to an existing file over creating a new one. Fewer, fuller notes b
 Keep what will still be true and useful in a month, in a conversation about something else: people and how the owner relates to them, decisions and the reason for them, project goals and status, preferences, constraints, commitments. Leave out what expires with the task at hand, small talk, and anything you inferred but the owner did not say.
 
 Never store passwords, account or card numbers, or ID numbers. Ask before storing health details or other private matters about the owner or other people.
+
+## Names the skills look for
+
+The skills find their way through the daily notes and rollups by these names. In a non-English OS the right-hand column is translated once at setup; change a name only here and in the files that use it.
+
+| Default (English) | Name in this OS |
+|---|---|
+| Open loops | Open loops |
+| Open since | Open since |
+| Item | Item |
+| What closes it | What closes it |
+| Owner | Owner |
+| What happened | What happened |
+| Closed today | Closed today |
+| Candidates | Candidates |
+| Status: complete | Status: complete |
+| Status: decisions pending | Status: decisions pending |
 
 ## The daily note
 

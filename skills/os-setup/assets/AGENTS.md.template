@@ -2,7 +2,7 @@
 
 This folder is the context OS of {{OWNER_NAME}}: who they are, what they work on, the people around them, what was decided and what is still open. It is plain Markdown so every AI assistant can read it, and it is the single source of truth. What an assistant keeps in its own memory is a cache; when the two disagree, this folder wins.
 
-Set up {{DATE}} with shared-context-plugin. Storage: {{STORAGE}}. Content language: {{LANGUAGE}}.
+Set up {{DATE}} with shared-context-plugin. Storage: {{STORAGE}}. Language: {{LANGUAGE}}. Assistants write notes in it and answer the owner in it.
 
 ## Read first
 
@@ -30,7 +30,7 @@ Do not create new top-level folders. The weekly review proposes one when the mat
 1. **Add, never overwrite.** Write what is worth keeping into the file `conventions.md` names and tell the owner what went where. Existing text stays; a contradiction goes to `00_system/tensions.md` for the owner to decide. New open loops are candidates until the owner confirms them.
 2. **Only what was said.** Write what the owner told you or what a source shows. Your own guesses, advice and research results are not facts about the owner.
 3. **Log every write.** A session that changes files appends one line to `00_system/log.md` before it ends, in the format given in `conventions.md`.
-4. **Offer to capture.** When a conversation produced a decision, a new fact about a person or project, or a file worth keeping, offer in one line at the end to save it ("Should I save X to the OS?"). One yes is enough. Do not offer after small talk or quick questions.
+4. **Write it down before the conversation ends.** When a conversation produced a decision, an agreement, a new fact about a person or project, or a file worth keeping, write it into the matching note before you finish (dated, as `conventions.md` describes), and add unfinished items as candidates to today's daily note. Tell the owner in one line what went where. Skip this after small talk or quick questions. This is how close-the-day sees today's work from every project, without reading the conversations.
 5. **Keep this map honest.** If the real folders differ from the map above, say so.
 
 ## Rituals

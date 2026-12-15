@@ -5,7 +5,7 @@ description: Weekly routine for the user's context OS. Use when the user says "w
 
 # Weekly review
 
-A short, decisive pass once a week. The open-loop decisions in step 2 are the point of this skill; everything else keeps the OS tidy. Talk to the user in their language.
+A short, decisive pass once a week. The open-loop decisions in step 2 are the point of this skill; everything else keeps the OS tidy. Talk to the user and write into the OS in the OS language that `AGENTS.md` names. The section, column and status names in this skill are the English defaults: always use the names listed under "Names the skills look for" in `00_system/conventions.md`, which may be translated.
 
 ## 0. Find the OS
 

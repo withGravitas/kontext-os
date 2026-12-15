@@ -8,9 +8,9 @@ We built it at [Gravitas](https://withgravitas.de) from the system we run our ow
 
 | Skill | Say | What happens |
 |---|---|---|
-| `os-setup` | "Set up my OS" | Two questions (name, storage), the folder structure, a five-question start interview that writes your first notes, and project instructions to paste into Claude and ChatGPT. |
+| `os-setup` | "Set up my OS" | Three questions (language, name, storage), the folder structure, a five-question start interview that writes your first notes, and project instructions to paste into Claude and ChatGPT. |
 | `capture` | "Remember this" | Saves something to the right file right away, after you confirm. |
-| `close-the-day` | "Close the day" | Goes through today's conversations, saves what is worth keeping, updates your open loops. |
+| `close-the-day` | "Close the day" | Reads what changed in the OS today (the log and file dates) and today's conversations, saves what is worth keeping, updates your open loops. |
 | `weekly-review` | "Weekly review" | Gets a decision on every open loop older than seven days (done, dated, delegated, dropped) and checks the structure. |
 
 ## How it works
@@ -41,7 +41,7 @@ The weekly review proposes a new folder (for clients, areas or resources) once t
 
 **Claude desktop app**
 
-Download `shared-context-plugin.plugin` from the latest [release](https://github.com/withGravitas/shared-context-plugin/releases) and upload it in the app's plugin settings.
+[Download the plugin file](https://github.com/withGravitas/shared-context-plugin/releases/latest/download/shared-context-plugin.plugin) (always the newest version) and upload it in the app's plugin settings.
 
 **Claude Code**
 

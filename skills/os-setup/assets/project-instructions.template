@@ -4,4 +4,6 @@ If you can open the OS folder ({{OS_PATH}}), read AGENTS.md there first and foll
 
 If you cannot open the folder, for example on the phone, search the {{STORAGE_SERVICE}} connector, and only inside the folder "{{OS_FOLDER}}". Read the matching files before you answer. Searching works by keywords, so try names, project names and distinctive terms. Do not answer from general memory when the OS should know.
 
-You may not be able to write to the OS from here. If something in this conversation is worth keeping, say so at the end and give it as a short block that can be saved later with "remember this".
+When this conversation produces a decision, an agreement or an open item and you can open the OS folder, write it into the matching note before the conversation ends, starting with today's date, and tell me in one line what went where. Open items go as candidates into today's daily note.
+
+If you cannot write to the OS from here, give it at the end as a short block that can be saved later with "remember this".

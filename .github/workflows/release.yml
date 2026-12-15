@@ -1,0 +1,27 @@
+name: Attach plugin file to release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+      - name: Check that the tag matches the manifest version
+        run: |
+          v=$(python3 -c "import json;print(json.load(open('.claude-plugin/plugin.json'))['version'])")
+          t="${{ github.event.release.tag_name }}"
+          if [ "v$v" != "$t" ]; then echo "Tag $t does not match plugin version $v"; exit 1; fi
+      - name: Build shared-context-plugin.plugin
+        run: zip -r shared-context-plugin.plugin . -x ".git/*" ".github/*" "dist/*" "*.DS_Store"
+      - name: Attach to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" shared-context-plugin.plugin --clobber

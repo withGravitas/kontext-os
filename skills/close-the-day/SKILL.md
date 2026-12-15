@@ -1,11 +1,11 @@
 ---
 name: close-the-day
-description: Evening routine for the user's context OS. Use when the user says "close the day", "end of day", "feierabend", "tagesabschluss", "schlussstrich", or when a scheduled evening run starts. Goes through the day's conversations, writes what is worth keeping into the right files, updates the open loops in the daily note and gives a short stand for tomorrow. Requires an OS set up with os-setup.
+description: Evening routine for the user's context OS. Use when the user says "close the day", "end of day", "feierabend", "tagesabschluss", "schließ den Tag ab", "schlussstrich", or when a scheduled evening run starts. Goes through the day's conversations, writes what is worth keeping into the right files, updates the open loops in the daily note and gives a short stand for tomorrow. Requires an OS set up with os-setup.
 ---
 
 # Close the day
 
-The evening pass that keeps the OS current without the user having to remember to save things during the day. Follow the steps in order. Talk to the user in their language.
+The evening pass that keeps the OS current without the user having to remember to save things during the day. Follow the steps in order. Talk to the user and write into the OS in the OS language that `AGENTS.md` names. The section, column and status names in this skill are the English defaults: always use the names listed under "Names the skills look for" in `00_system/conventions.md`, which may be translated.
 
 ## 0. Find the OS
 
@@ -13,18 +13,21 @@ The OS is the folder that contains an `AGENTS.md` with the line `shared-context-
 
 ## 1. Collect the day
 
-The day's material is in three places. Go through all three.
+Go through these sources in this order. The first two work on every platform and in a scheduled run; they are the backbone of this step.
 
-1. **Conversations.** If your environment lets you list or search this user's past conversations, list today's. Say which scope you can see (for example "conversations in this project"), because conversations outside that scope are invisible to you. Open the ones that are not small talk and read them. Skip conversations whose content is already in the log (a `capture` line today for the same topic).
+1. **The log.** Read today's lines in `00_system/log.md`. Every session that wrote to the OS today, from any project or assistant, left a line naming the files it wrote. Read the dated additions from today in those files.
+2. **Changed files.** List every file in the OS whose modification date is today, including files the user edited by hand. With a shell: `find <os> -type f -name '*.md' -newermt "$(date +%F)"` (on Windows: `Get-ChildItem -Recurse -Filter *.md | Where-Object LastWriteTime -ge (Get-Date).Date`). Without a shell, use whatever file listing with dates your environment offers. In each changed file, read the additions that start with today's date; in a new file, read all of it. A changed file without a dated addition: read it and compare it with what the log says, and treat what you cannot place as a change the user made by hand.
+3. **Conversations.** If your environment lets you list or search this user's past conversations, list today's. Say which scope you can see (for example "conversations in this project"), because conversations outside that scope are invisible to you. Read the ones that are not small talk and whose content is not already covered by sources 1 and 2.
    If you cannot list past conversations, say so plainly and ask the user which conversations today mattered and what came out of them. Never reconstruct conversations from a general memory of the user and present that as today's record.
-2. **Files.** Files in the OS changed today (check modification dates if you can) and today's lines in `00_system/log.md`.
-3. **The user.** Ask one question: "Anything from today I should know that did not happen in a chat?" Accept "no".
+4. **The user.** If the user is present, ask one question: "Anything from today I should know that is not in the OS yet?" Accept "no".
+
+Together these feed "What happened" in the daily note, the items to save in step 2 and the candidates for new open loops in step 3.
 
 ## 2. Save what is worth keeping
 
 Apply the same logic as capture: pick the durable parts by "What counts as worth keeping" in `conventions.md`, find the target file by "Where things go", read it, and write. This step runs the same with or without the user present.
 
-- Add to existing files or create new ones; never rewrite or delete what is there.
+- Add to existing files or create new ones; never rewrite or delete what is there. An addition to an existing note starts with today's date, as `conventions.md` describes.
 - Write only what the source shows: what the user said or decided, what a document states. Your own conclusions stay out.
 - A contradiction with existing text goes to `00_system/tensions.md`; the existing text stays.
 - Keep a list of what you wrote where; step 4 reports it, so the user can correct anything in one sentence.
