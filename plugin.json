@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kontext-os",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Kontext-OS: ein gemeinsames Gedächtnis aus Markdown-Dateien, das Claude, ChatGPT und andere KI-Assistenten lesen und pflegen. Für Geschäftsführende und Führungskräfte. Vier Skills: os-setup, capture, close-the-day, weekly-review.",
   "author": {
     "name": "Gravitas GmbH",

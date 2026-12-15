@@ -11,7 +11,7 @@ Wenn du die Person zwischen festen Optionen wählen lässt, nutze Auswahlknöpfe
 
 ## Schritt 0: Gibt es schon ein OS?
 
-Such in den Ordnern, die du erreichst, nach einer Datei `AGENTS.md`, die `kontext-os` enthält (in älteren Installationen `shared-context-plugin`) und neben einem Ordner `00_system` liegt. Findest du eine, richte kein zweites OS ein. Sag der Person, wo es liegt, und biete stattdessen das weekly-review an, das auch die Struktur prüft. Hör hier auf, es sei denn, sie will ausdrücklich ein neues an anderer Stelle.
+Such in den Ordnern, die du erreichst, nach einer Datei `AGENTS.md`, die `kontext-os` enthält und neben einem Ordner `00_system` liegt. Findest du eine, richte kein zweites OS ein. Sag der Person, wo es liegt, und biete stattdessen das weekly-review an, das auch die Struktur prüft. Hör hier auf, es sei denn, sie will ausdrücklich ein neues an anderer Stelle.
 
 ## Schritt 1: die Sprache
 

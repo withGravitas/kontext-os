@@ -9,7 +9,7 @@ Der Abendlauf, der das OS aktuell hält, ohne dass die Person tagsüber ans Spei
 
 ## 0. Das OS finden
 
-Das OS ist der Ordner mit einer `AGENTS.md`, die `kontext-os` enthält (in älteren Installationen `shared-context-plugin`), neben einem Ordner `00_system`. Erreichst du es nicht, sag das in einem Satz und hör auf: Dieser Ablauf schreibt Dateien und hat ohne sie nichts zu tun. Lies zuerst `AGENTS.md` und `00_system/conventions.md`.
+Das OS ist der Ordner mit einer `AGENTS.md`, die `kontext-os` enthält, neben einem Ordner `00_system`. Erreichst du es nicht, sag das in einem Satz und hör auf: Dieser Ablauf schreibt Dateien und hat ohne sie nichts zu tun. Lies zuerst `AGENTS.md` und `00_system/conventions.md`.
 
 ## 1. Den Tag zusammentragen
 
