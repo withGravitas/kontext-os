@@ -21,6 +21,14 @@ If the destination folder from this table does not exist yet, create it. Prefer 
 
 **Every addition to an existing note starts with the date**, as a line or list item of its own: `2026-12-15: Decided to postpone the launch to March; budget not approved yet.` New notes carry the date in their first lines. close-the-day finds the day's work by these dates, so an undated addition is easy to miss.
 
+## Text in the OS, files next to it
+
+The OS holds text, so every assistant can search and read it, on the computer and on the phone: `.md` notes, plus `.csv` for tables an assistant should read. PDFs, Office files (Word, Excel, PowerPoint), images and videos go into the files folder `{{OS_FOLDER}}-files/` next to the OS folder, on the same storage; create it with the first file. If the owner already keeps documents in a folder of their own, link there instead.
+
+- The note links to the file. A file an assistant creates (a PDF, a deck, a spreadsheet) goes straight into the files folder.
+- **A file that is a source of knowledge gets a note.** A contract, an offer, minutes, a report: the note holds the facts that matter (who, what, amounts, dates, decisions) and the link to the file. Then every assistant finds the content without opening the file.
+- One exception: an image that belongs to a note and has no text source may sit next to the note, if the note says why.
+
 ## Naming
 
 - Folders and files: `lowercase-kebab`, for example `website-relaunch`.

@@ -71,9 +71,9 @@ CLAUDE.md                 one line: @AGENTS.md
 60_daily/
 ```
 
-`50_notes/` and `90_archive/` are in the map of `AGENTS.md` but are created only when the first note goes there. An empty folder nobody uses yet is noise.
+`50_notes/` and `90_archive/` are in the map of `AGENTS.md` but are created only when the first note goes there. An empty folder nobody uses yet is noise. The same holds for the files folder `<storage>/{{OS_FOLDER}}-files/` next to the OS, which `conventions.md` describes.
 
-Fill the placeholders in the templates: `{{OS_NAME}}`, `{{OWNER_NAME}}`, `{{STORAGE}}` (for example "Google Drive, mirrored"), `{{LANGUAGE}}` (the language from step 1), `{{DATE}}` (today, YYYY-MM-DD).
+Fill the placeholders in the templates: `{{OS_NAME}}`, `{{OWNER_NAME}}`, `{{STORAGE}}` (for example "Google Drive, mirrored"), `{{LANGUAGE}}` (the language from step 1), `{{DATE}}` (today, YYYY-MM-DD), `{{OS_FOLDER}}` (the OS folder name, for example `anna-os`).
 
 If the language is not English, translate the templates as you write them: all prose, headings and table texts, and in `conventions.md` the right-hand column of "Names the skills look for" together with the daily note shape that uses those names. Keep unchanged: folder and file names, paths in backticks, `[[links]]`, the placeholders' structure, and the last line of `AGENTS.md` that names shared-context-plugin (the skills find the OS by it). Do not add other folders. The weekly-review proposes new ones when the material for them exists; an empty folder nobody understands is the fastest way to make someone stop using the system.
 
@@ -102,7 +102,7 @@ Use `[[file-name]]` links between them where they relate, for example a person w
 
 ## Step 6: instructions for the assistants
 
-`AGENTS.md` only works where an assistant has the OS folder open. Chats in other projects, chats without the folder and the phone never see it. Two short texts close that gap. Fill both templates, translate them into the OS language, and show each as one block the user can copy, with exactly where it goes. Placeholders: `{{OS_PATH}}` is the full local path, `{{OS_FOLDER}}` the folder name, `{{STORAGE_SERVICE}}` "Google Drive" or "OneDrive"; for a local-only OS drop the lines about the connector.
+`AGENTS.md` only works where an assistant has the OS folder open. Chats in other projects, chats without the folder and the phone never see it. Two short texts close that gap. Fill both templates, translate them into the OS language, and show each as one block the user can copy, with exactly where it goes. Translate only: keep every line and every rule, do not shorten, merge or rephrase. The line about putting decisions and open items into the OS before a conversation ends is the one that matters most in everyday use. Placeholders: `{{OS_PATH}}` is the full local path, `{{OS_FOLDER}}` the folder name, `{{STORAGE_SERVICE}}` "Google Drive" or "OneDrive"; for a local-only OS drop the lines about the connector.
 
 **1. Personal instructions** from `assets/personal-instructions.template`. They apply in every conversation, so every chat knows the OS exists and where its rules are. They point to `AGENTS.md` and repeat none of its rules, so the rules live in one place only.
 

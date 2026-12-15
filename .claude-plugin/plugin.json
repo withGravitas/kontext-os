@@ -1,6 +1,6 @@
 {
   "name": "shared-context-plugin",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "One context OS of plain Markdown files that Claude, ChatGPT and other AI assistants all read and maintain. Four skills: os-setup, capture, close-the-day, weekly-review.",
   "author": {
     "name": "Gravitas GmbH",

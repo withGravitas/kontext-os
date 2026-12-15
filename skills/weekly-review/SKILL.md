@@ -49,14 +49,15 @@ Check and report, with a proposed fix per finding. Change nothing without the us
 3. **Empty folders and orphans:** empty folders, and notes with no link in or out.
 4. **Naming:** files and folders that break the naming in `conventions.md`.
 5. **Rollup completeness:** every finished week since setup has a `60_daily/YYYY-Www.md`, and its second line reads `Status: complete`. A rollup still on `decisions pending` after the following Tuesday is a finding: propose to run its decisions now instead of a new review. A missing rollup is a finding too.
-6. **Unasked structure:** folders, files or tag systems that were added without being in the map of `AGENTS.md` or in `conventions.md`. Propose to add them to both or to move their content into the existing folders.
+6. **Files in the OS:** every file in the OS that is not `.md` or `.csv`, except an image that a note explains. Propose moving it to the files folder next to the OS (`conventions.md`, "Text in the OS, files next to it"), and for a file that is a source of knowledge, a note with its facts and the link.
+7. **Unasked structure:** folders, files or tag systems that were added without being in the map of `AGENTS.md` or in `conventions.md`. Propose to add them to both or to move their content into the existing folders.
 
 **In the first weekly review of each month, also ask whether the structure still fits:**
 
-7. **Too full:** a folder with more than about 30 files on one level, or a group of files that share a name part (the same company, person or topic). Propose a subfolder or a new top-level folder. Typical candidates: `15_clients/` (one folder per client), `30_areas/` (ongoing responsibilities without an end), `40_resources/` (reusable templates and references).
-8. **Too long:** a note of more than about 400 lines, or one with dated additions over many months. Propose splitting it (by year or by sub-topic) with links between the parts.
-9. **Misfiled:** the same kind of note landing again and again where `conventions.md` does not put it (for example client meetings in `50_notes/`). Propose a new row in "Where things go", or a new folder if item 7 also applies.
-10. **Dead:** a project or folder nobody touched for 90 days. Propose moving it to `90_archive/`. Daily notes older than a quarter go there too; weekly rollups stay.
+8. **Too full:** a folder with more than about 30 files on one level, or a group of files that share a name part (the same company, person or topic). Propose a subfolder or a new top-level folder. Typical candidates: `15_clients/` (one folder per client), `30_areas/` (ongoing responsibilities without an end), `40_resources/` (reusable templates and references).
+9. **Too long:** a note of more than about 400 lines, or one with dated additions over many months. Propose splitting it (by year or by sub-topic) with links between the parts.
+10. **Misfiled:** the same kind of note landing again and again where `conventions.md` does not put it (for example client meetings in `50_notes/`). Propose a new row in "Where things go", or a new folder if item 8 also applies.
+11. **Dead:** a project or folder nobody touched for 90 days. Propose moving it to `90_archive/`. Daily notes older than a quarter go there too; weekly rollups stay.
 
 **Change one step at a time, never the whole structure.** Propose at most one structural change per week, even when several findings point the same way; list the others for the coming weeks. Never propose replacing the structure as a whole: it breaks every habit and every reference at once, which is how systems like this get abandoned. When the user agrees to a change, make it, keep `[[links]]` working (they go by file name, so moving is safe; renaming a file needs its links updated), add new folders to the map in `AGENTS.md` and to "Where things go" in `conventions.md`, and log it.
 

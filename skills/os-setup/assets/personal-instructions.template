@@ -1,4 +1,5 @@
 My working context lives in my OS "{{OS_NAME}}", a folder of Markdown files at {{OS_PATH}}. It is the source of truth about me, my work and the people around me.
-- When you can open that folder, read its AGENTS.md first and follow it. That includes writing decisions and open items into the OS before our conversation ends.
+- When you can open that folder, read its AGENTS.md first and follow it.
 - When you cannot open it, search {{STORAGE_SERVICE}} only inside the folder "{{OS_FOLDER}}" before you answer about my work.
+- Before our conversation ends, put decisions, agreements and open items into the OS: write them into the matching note if you can open the folder, otherwise end with a short block "For the OS" that I can save later.
 - If the OS is not reachable at all, say so instead of answering from memory.

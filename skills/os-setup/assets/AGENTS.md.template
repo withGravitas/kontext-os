@@ -31,7 +31,8 @@ Do not create new top-level folders. The weekly review proposes one when the mat
 2. **Only what was said.** Write what the owner told you or what a source shows. Your own guesses, advice and research results are not facts about the owner.
 3. **Log every write.** A session that changes files appends one line to `00_system/log.md` before it ends, in the format given in `conventions.md`.
 4. **Write it down before the conversation ends.** When a conversation produced a decision, an agreement, a new fact about a person or project, or a file worth keeping, write it into the matching note before you finish (dated, as `conventions.md` describes), and add unfinished items as candidates to today's daily note. Tell the owner in one line what went where. Skip this after small talk or quick questions. This is how close-the-day sees today's work from every project, without reading the conversations.
-5. **Keep this map honest.** If the real folders differ from the map above, say so.
+5. **Text in the OS, files next to it.** PDFs, Office files, images and videos go into the files folder next to the OS, as `conventions.md` describes; a file that is a source of knowledge gets a note with its facts and a link.
+6. **Keep this map honest.** If the real folders differ from the map above, say so.
 
 ## Rituals
 

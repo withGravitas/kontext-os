@@ -30,7 +30,7 @@ CLAUDE.md          points Claude to AGENTS.md
 
 `AGENTS.md` is an open convention that Claude, ChatGPT/Codex, Cursor and other agents read. The rules in it apply to every assistant: the folder is the single source of truth, assistants add and report what they wrote, contradictions go to an open list in `00_system/` for you to decide, every change leaves a line in the log.
 
-The weekly review proposes a new folder (for clients, areas or resources) once there is material for it.
+The OS holds text only; PDFs, Office files and images go into a files folder next to it, and a file that matters gets a short note with its facts. The weekly review proposes a new folder (for clients, areas or resources) once there is material for it.
 
 ## Requirements
 
