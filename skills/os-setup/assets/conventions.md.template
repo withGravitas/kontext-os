@@ -4,20 +4,20 @@ Die Regeln, die {{OS_NAME}} in Ordnung halten. Jeder Skill und jeder Assistent l
 
 ## Wo etwas hingehört
 
-Stell die Fragen in dieser Reihenfolge und nimm den ersten Treffer.
+Jeder Ordner auf oberster Ebene hat einen `_guide.md`, der sagt, was hineingehört und was nicht. Lies ihn, bevor du dort etwas ablegst. Diese Tabelle ist nur der Index; stell die Fragen in dieser Reihenfolge und nimm den ersten Treffer.
 
-| Frage | Ziel |
+| Frage | Ordner |
 |---|---|
-| Geht es um die Person selbst: Rolle, Hintergrund, Vorlieben, Arbeitsweise mit Assistenten? | `10_context/me.md` |
-| Geht es um das Unternehmen oder die Organisation: was sie macht, anbietet, plant, Fakten? | `10_context/<firmenname>.md` |
-| Geht es um einen Menschen? | `10_context/people/<vorname-nachname>.md` |
-| Gehört es zu einer Arbeit mit Ziel und Ende? | `20_projects/<projektname>/` |
-| Ist es passiert oder wurde es gelernt: ein Meeting, eine Entscheidung, eine Recherche? | `50_notes/` |
-| Ist es unerledigt, ohne Datum und würde sonst vergessen? | die Tabelle "Offene Punkte" in der heutigen `60_daily/JJJJ-MM-TT.md` |
-| Ist es abgeschlossen oder tot? | `90_archive/`, mit seinem bisherigen Namen |
+| Geht es um die Person, das Unternehmen oder einen Menschen? | `10_context/` |
+| Gehört es zu einer Arbeit mit Ziel und Ende? | `20_projects/` |
+| Ist es passiert oder wurde es gelernt (Meeting, Entscheidung, Recherche) und gehört zu keinem einzelnen Projekt? | `50_notes/` |
+| Ist es unerledigt, ohne Datum und würde sonst vergessen? | die Tabelle "Offene Punkte" in der heutigen Tagesnotiz in `60_daily/` |
+| Ist es abgeschlossen oder tot? | `90_archive/` |
 | Widerspricht es etwas, das schon im OS steht? | `00_system/tensions.md`, siehe unten |
 
-Gibt es den Zielordner aus dieser Tabelle noch nicht, leg ihn an. Ergänze lieber eine bestehende Datei, als eine neue anzulegen. Wenige, volle Notizen sind besser als viele Bruchstücke.
+Kommt ein neuer Ordner auf oberster Ebene dazu, bekommt er einen eigenen `_guide.md` nach dem Muster der anderen und eine Zeile in dieser Tabelle. Unterordner brauchen keinen Guide.
+
+Ergänze lieber eine bestehende Datei, als eine neue anzulegen. Wenige, volle Notizen sind besser als viele Bruchstücke.
 
 **Jeder Nachtrag in einer bestehenden Notiz beginnt mit dem Datum**, als eigene Zeile oder eigener Listenpunkt: `2026-12-15: Launch auf März verschoben; Budget noch nicht freigegeben.` Neue Notizen tragen das Datum in ihren ersten Zeilen. close-the-day findet die Arbeit des Tages über diese Daten; ein Nachtrag ohne Datum geht leicht unter.
 
@@ -61,32 +61,9 @@ Die Skills finden sich in Tagesnotizen und Wochennotizen über diese Namen zurec
 | Status: vollständig | Status: vollständig |
 | Status: Entscheidungen offen | Status: Entscheidungen offen |
 
-## Die Tagesnotiz
+## Tagesnotiz und Wochennotiz
 
-Die neueste Tagesnotiz ist der aktuelle Stand von allem, was offen ist. Aufbau:
-
-```markdown
-# JJJJ-MM-TT
-
-## Offene Punkte
-
-| Offen seit | Punkt | Was ihn schließt | Verantwortlich |
-|---|---|---|---|
-
-## Was passiert ist
-
-Was heute tatsächlich passiert ist und was dabei herauskam.
-
-## Heute erledigt
-
-Punkte, die die Tabelle verlassen haben, mit einer Zeile dazu, wie sie abgeschlossen wurden.
-```
-
-Drei Regeln:
-
-1. **Das Alter bleibt.** Wird eine neue Tagesnotiz angelegt, wird jede offene Zeile aus der vorigen mit ihrem ursprünglichen Datum unter "Offen seit" übernommen. Das Alter erzeugt den Druck.
-2. **Jede Zeile nennt, was sie schließt.** "Angebot an Müller verschickt" schließt. "Bei Müller nachhaken" schließt nicht. Kann niemand sagen, was den Punkt schließt, oder liegt der nächste Schritt bei jemand anderem, kommt er nicht in die Tabelle.
-3. **Nur das Wochenreview entfernt Zeilen, die nicht erledigt sind.** Andere Skills dürfen Zeilen hinzufügen und erledigte unter "Heute erledigt" verschieben. Kein Skill löscht eine Zeile, die die Person von Hand geschrieben hat. Eine Zeile steht nie gleichzeitig unter "Heute erledigt" und in der Tabelle.
+Aufbau und Regeln stehen in `60_daily/_guide.md`.
 
 ## Widersprüche (Tensions)
 

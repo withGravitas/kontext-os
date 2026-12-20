@@ -1,27 +1,41 @@
-name: Attach plugin file to release
+name: Release
+
+# A push to main that raises the version in .claude-plugin/plugin.json
+# creates the release vX.Y.Z with kontext-os.plugin attached. The commit
+# message becomes the release notes. A version that already has a release
+# is skipped, so ordinary pushes do nothing.
 
 on:
-  release:
-    types: [published]
+  push:
+    branches: [main]
+    paths: [".claude-plugin/plugin.json"]
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.release.tag_name }}
-      - name: Check that the tag matches the manifest version
-        run: |
-          v=$(python3 -c "import json;print(json.load(open('.claude-plugin/plugin.json'))['version'])")
-          t="${{ github.event.release.tag_name }}"
-          if [ "v$v" != "$t" ]; then echo "Tag $t does not match plugin version $v"; exit 1; fi
-      - name: Build kontext-os.plugin
-        run: zip -r kontext-os.plugin . -x ".git/*" ".github/*" "dist/*" "*.DS_Store"
-      - name: Attach to release
+      - name: Read version
+        id: v
+        run: echo "version=$(python3 -c "import json;print(json.load(open('.claude-plugin/plugin.json'))['version'])")" >> "$GITHUB_OUTPUT"
+      - name: Skip if the release exists
+        id: exists
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "${{ github.event.release.tag_name }}" kontext-os.plugin --clobber
+        run: |
+          if gh release view "v${{ steps.v.outputs.version }}" >/dev/null 2>&1; then echo "skip=true" >> "$GITHUB_OUTPUT"; else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Build kontext-os.plugin
+        if: steps.exists.outputs.skip == 'false'
+        run: zip -r kontext-os.plugin . -x ".git/*" ".github/*" "dist/*" "*.DS_Store"
+      - name: Create release
+        if: steps.exists.outputs.skip == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git log -1 --pretty=%B > notes.md
+          printf '\n\n**Download:** `kontext-os.plugin` unten. In den Plugin-Einstellungen der Claude-Desktop-App hochladen, dann "Richte mein OS ein" sagen.\n' >> notes.md
+          gh release create "v${{ steps.v.outputs.version }}" kontext-os.plugin --title "v${{ steps.v.outputs.version }}" --notes-file notes.md --target "$GITHUB_SHA"

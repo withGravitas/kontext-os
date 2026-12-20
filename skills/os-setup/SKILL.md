@@ -76,19 +76,22 @@ Leg den OS-Ordner `<Speicher>/<ordnername>/` an und darin genau das:
 ```
 AGENTS.md                 aus assets/AGENTS.md.template
 CLAUDE.md                 eine Zeile: @AGENTS.md
+00_system/_guide.md       aus assets/guides/00_system.md
 00_system/conventions.md  aus assets/conventions.md.template
 00_system/tensions.md     aus assets/tensions.md.template
 00_system/log.md          aus assets/log.md.template
-10_context/
-20_projects/
-60_daily/
+10_context/_guide.md      aus assets/guides/10_context.md
+20_projects/_guide.md     aus assets/guides/20_projects.md
+50_notes/_guide.md        aus assets/guides/50_notes.md
+60_daily/_guide.md        aus assets/guides/60_daily.md
+90_archive/_guide.md      aus assets/guides/90_archive.md
 ```
 
-`50_notes/` und `90_archive/` stehen in der Übersicht von `AGENTS.md`, entstehen aber erst mit der ersten Notiz, die dorthin gehört. Ein leerer Ordner, den noch niemand nutzt, ist nur Rauschen. Dasselbe gilt für den Dateiordner `<Speicher>/{{OS_FOLDER}}-files/` neben dem OS, den `conventions.md` beschreibt.
+Jeder Ordner auf oberster Ebene hat von Anfang an seinen `_guide.md`. Ein Assistent, der in einem Ordner arbeitet, liest dort in wenigen Zeilen, was hineingehört, auch auf dem Handy über die Suche, und ein Ordner mit Guide erklärt sich selbst, auch wenn noch keine Notiz darin liegt. Der Dateiordner `<Speicher>/{{OS_FOLDER}}-files/` neben dem OS entsteht erst mit der ersten Datei, wie `conventions.md` es beschreibt.
 
 Füll die Platzhalter in den Vorlagen: `{{OS_NAME}}`, `{{OWNER_NAME}}`, `{{STORAGE}}` (zum Beispiel "Google Drive, gespiegelt"), `{{LANGUAGE}}` (die Sprache aus Schritt 1), `{{DATE}}` (heute, JJJJ-MM-TT), `{{OS_FOLDER}}` (der Ordnername, zum Beispiel `anna-os`).
 
-Ist die Sprache nicht Deutsch, übersetzt du die Vorlagen beim Schreiben: allen Fließtext, alle Überschriften und Tabellentexte, und in `conventions.md` die rechte Spalte von "Namen, nach denen die Skills suchen" zusammen mit dem Aufbau der Tagesnotiz, der diese Namen verwendet. Unverändert bleiben: Ordner- und Dateinamen, Pfade in Backticks, `[[Links]]` und die letzte Zeile von `AGENTS.md`, die kontext-os nennt (an ihr finden die Skills das OS). Leg keine weiteren Ordner an. Das weekly-review schlägt neue vor, sobald es Material dafür gibt; ein leerer Ordner, den niemand versteht, ist der schnellste Weg, dass jemand das System nicht mehr benutzt.
+Ist die Sprache nicht Deutsch, übersetzt du die Vorlagen beim Schreiben, die Guides eingeschlossen: allen Fließtext, alle Überschriften und Tabellentexte, und in `conventions.md` die rechte Spalte von "Namen, nach denen die Skills suchen" zusammen mit dem Aufbau der Tagesnotiz in `60_daily/_guide.md`, der diese Namen verwendet. Unverändert bleiben: Ordner- und Dateinamen, Pfade in Backticks, `[[Links]]` und die letzte Zeile von `AGENTS.md`, die kontext-os nennt (an ihr finden die Skills das OS). Leg keine weiteren Ordner an. Das weekly-review schlägt neue vor, sobald es Material dafür gibt; ein leerer Ordner, den niemand versteht, ist der schnellste Weg, dass jemand das System nicht mehr benutzt.
 
 `CLAUDE.md` gibt es, damit Claude dieselben Anweisungen findet wie jeder andere Assistent. Schreib nie Regeln hinein; die gehören in `AGENTS.md`.
 
@@ -152,7 +155,7 @@ Kann deine Umgebung keine geplanten Aufgaben anlegen, sag das und biete stattdes
 
 ## Schritt 8: Abschluss
 
-Leg die heutige Tagesnotiz `60_daily/JJJJ-MM-TT.md` mit dem Aufbau aus `00_system/conventions.md` und einer leeren Tabelle der offenen Punkte an. Schreib die erste Zeile in `00_system/log.md`.
+Leg die heutige Tagesnotiz `60_daily/JJJJ-MM-TT.md` mit dem Aufbau aus `60_daily/_guide.md` und einer leeren Tabelle der offenen Punkte an. Schreib die erste Zeile in `00_system/log.md`.
 
 Fass dann für die Person zusammen, was sie jetzt hat, kurz und als Tabelle oder Liste:
 

@@ -9,6 +9,7 @@ Eingerichtet am {{DATE}} mit Kontext-OS. Speicher: {{STORAGE}}. Sprache: {{LANGU
 1. Diese Datei.
 2. `00_system/conventions.md`, bevor du etwas anlegst, verschiebst oder ablegst. Dort steht, wo alles hingehört.
 3. `10_context/me.md`, bevor du etwas für oder über {{OWNER_NAME}} schreibst. Dort steht, wie {{OWNER_NAME}} mit Assistenten arbeiten möchte.
+4. Den `_guide.md` eines Ordners, bevor du darin arbeitest. Dort steht in wenigen Zeilen, was hineingehört und was nicht.
 
 Lies dann die Dateien, die die Aufgabe braucht. Antworte nicht aus der Erinnerung an ein früheres Gespräch, wenn die Antwort in diesem Ordner steht.
 
@@ -19,11 +20,11 @@ Lies dann die Dateien, die die Aufgabe braucht. Antworte nicht aus der Erinnerun
 | `00_system` | Wie das OS funktioniert: Konventionen, Log, offene Widersprüche (Tensions). |
 | `10_context` | Wer und was: {{OWNER_NAME}}, das Unternehmen, die Menschen im Umfeld (`10_context/people/`). |
 | `20_projects` | Arbeit mit Ziel und Ende. Ein Ordner pro Projekt, mit einer gleichnamigen Notiz. |
-| `50_notes` | Was passiert ist oder gelernt wurde: Meetingnotizen, Entscheidungen, Recherchen. Entsteht bei Bedarf mit der ersten solchen Notiz. |
+| `50_notes` | Was passiert ist oder gelernt wurde: Meetingnotizen, Entscheidungen, Recherchen. |
 | `60_daily` | Aktueller Stand, kein Tagebuch. Die neueste Tagesnotiz enthält jeden offenen Punkt mit seinem Alter. Die Wochennotizen liegen auch hier. |
-| `90_archive` | Abgeschlossene Projekte und veraltete Notizen. Hierher verschoben, nie gelöscht. Entsteht bei Bedarf mit dem ersten archivierten Eintrag. |
+| `90_archive` | Abgeschlossene Projekte und veraltete Notizen. Hierher verschoben, nie gelöscht. |
 
-Leg keine neuen Ordner auf oberster Ebene an. Das Wochenreview schlägt einen vor, sobald es das Material dafür gibt.
+Jeder dieser Ordner hat einen `_guide.md`. Leg keine neuen Ordner auf oberster Ebene an. Das Wochenreview schlägt einen vor, sobald es das Material dafür gibt, und legt ihn mit eigenem Guide an.
 
 ## Regeln für jeden Assistenten
 

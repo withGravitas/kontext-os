@@ -2,4 +2,4 @@
 
 Eine Zeile pro Session, die Dateien geändert hat, die neueste unten. Format in `conventions.md`.
 
-{{DATE}} | os-setup | read: none | wrote: AGENTS.md, CLAUDE.md, 00_system, 10_context, 20_projects, 60_daily | flagged: none
+{{DATE}} | os-setup | read: none | wrote: AGENTS.md, CLAUDE.md, alle Ordner mit _guide.md, 00_system, 10_context, 20_projects, 60_daily | flagged: none

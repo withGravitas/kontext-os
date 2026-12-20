@@ -26,10 +26,12 @@ CLAUDE.md          verweist Claude auf AGENTS.md
 00_system/         Konventionen, Log, offene Widersprüche
 10_context/        Sie, Ihr Unternehmen, die Menschen in Ihrem Umfeld
 20_projects/       Arbeit mit Ziel und Ende
-50_notes/          Meetings, Entscheidungen, Recherchen (entsteht bei Bedarf)
+50_notes/          Meetings, Entscheidungen, Recherchen
 60_daily/          die offenen Punkte von heute und die Wochennotizen
-90_archive/        Abgeschlossenes (entsteht bei Bedarf)
+90_archive/        Abgeschlossenes
 ```
+
+Jeder Ordner hat einen kurzen `_guide.md`, der sagt, was hineingehört. Assistenten lesen ihn, bevor sie dort arbeiten.
 
 `AGENTS.md` ist ein offener Standard, den Claude, ChatGPT/Codex, Cursor und andere Agenten lesen. Die Regeln darin gelten für jeden Assistenten: Der Ordner ist die maßgebliche Quelle, Assistenten ergänzen und sagen, was sie geschrieben haben, Widersprüche landen auf einer Liste in `00_system/` und Sie entscheiden, jede Änderung hinterlässt eine Zeile im Log.
 

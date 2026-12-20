@@ -25,7 +25,7 @@ Daraus speisen sich "Was passiert ist" in der Tagesnotiz, das, was in Schritt 2 
 
 ## 2. Festhalten, was wichtig ist
 
-Wende dieselbe Logik an wie capture: Wähl die dauerhaften Teile nach "Was festgehalten wird" in `conventions.md`, finde die Zieldatei über "Wo etwas hingehört", lies sie und schreib. Dieser Schritt läuft mit und ohne die Person gleich.
+Wende dieselbe Logik an wie capture: Wähl die dauerhaften Teile nach "Was festgehalten wird" in `conventions.md`, finde die Zieldatei über "Wo etwas hingehört" und den `_guide.md` des Zielordners, lies sie und schreib. Dieser Schritt läuft mit und ohne die Person gleich.
 
 - Ergänze bestehende Dateien oder leg neue an; schreib nichts um und lösch nichts. Ein Nachtrag in einer bestehenden Notiz beginnt mit dem heutigen Datum, wie `conventions.md` es beschreibt.
 - Schreib nur, was die Quelle zeigt: was die Person gesagt oder entschieden hat, was in einem Dokument steht. Deine eigenen Schlüsse bleiben draußen.
@@ -34,7 +34,7 @@ Wende dieselbe Logik an wie capture: Wähl die dauerhaften Teile nach "Was festg
 
 ## 3. Die Tagesnotiz aktualisieren
 
-Arbeite in der heutigen `60_daily/JJJJ-MM-TT.md`. Ist die neueste Tagesnotiz älter als gestern (ein verpasster Abend), deck die Tage dazwischen mit ab: Lies in Schritt 1 Log und geänderte Dateien seit dem Datum dieser Notiz, und schreib "Was passiert ist" für jeden verpassten Tag in seine eigene Tagesnotiz, vor der heutigen. Gibt es die heutige Notiz noch nicht, leg sie mit dem Aufbau aus `conventions.md` an und übernimm jede Zeile der Tabelle "Offene Punkte" aus der neuesten Tagesnotiz, mit ihrem ursprünglichen Datum unter "Offen seit".
+Arbeite in der heutigen `60_daily/JJJJ-MM-TT.md`. Ist die neueste Tagesnotiz älter als gestern (ein verpasster Abend), deck die Tage dazwischen mit ab: Lies in Schritt 1 Log und geänderte Dateien seit dem Datum dieser Notiz, und schreib "Was passiert ist" für jeden verpassten Tag in seine eigene Tagesnotiz, vor der heutigen. Gibt es die heutige Notiz noch nicht, leg sie mit dem Aufbau aus `60_daily/_guide.md` an und übernimm jede Zeile der Tabelle "Offene Punkte" aus der neuesten Tagesnotiz, mit ihrem ursprünglichen Datum unter "Offen seit".
 
 - **Was passiert ist:** ein paar Sätze dazu, was heute tatsächlich passiert ist und was dabei herauskam.
 - **Heute erledigt:** Verschieb jeden Punkt hierher, der wirklich abgeschlossen ist, mit einer Zeile dazu, wie. Ein Punkt ist erledigt, wenn das existiert, was in "Was ihn schließt" steht, nicht schon bei Fortschritt. Wo du nachsehen kannst (eine Datei, eine Notiz, eine Nachricht), siehst du nach, bevor du ihn verschiebst.
